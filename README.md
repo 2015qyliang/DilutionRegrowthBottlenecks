@@ -1,6 +1,6 @@
 # DilutionRegrowthBottlenecks
 
-## Stochastic founder-entry signatures and deterministic-enriched endpoint regimes shape microbial community reassembly after dilution bottlenecks
+## Founder sampling and non-neutral regrowth jointly shape microbial community reassembly after dilution bottlenecks
 
 Authors: **Qi-Yun Liang**, Wen-Xing Yu, Ke-Lei Zhu, Guan-Jun Chen, **Da-Shuai Mu***, **Zong-Jun Du***
 
