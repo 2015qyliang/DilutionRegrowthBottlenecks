@@ -1,0 +1,4 @@
+"Test","Factor","Statistic","R2 / R / A","F statistic","P value","Permutations"
+"PERMANOVA","Dilution treatment",NA,0.388742940664624,18.0616311030903,0.001,999
+"ANOSIM","Dilution treatment",0.69029364111277,0.69029364111277,NA,0.001,999
+"MRPP","Dilution treatment",0.638269188716405,0.222115210490426,NA,0.001,999

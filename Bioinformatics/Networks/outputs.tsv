@@ -1,0 +1,34 @@
+Target	File	Role	Content
+Supplementary_Fig_S7	S7A_networks.pdf	Panel	A. Full networks, module colours and network metrics.
+Supplementary_Fig_S7	S7A_nodes.tsv	Data	A. Coordinates, node IDs, module IDs and colours.
+Supplementary_Fig_S7	Network_topology.tsv	Data	A. Node numbers, links and modularity.
+Supplementary_Fig_S7	Degree_audit.tsv	Check	A. Compare node attributes with degrees computed from edges.
+Supplementary_Fig_S8	figures/Supplementary_Fig_S8.pdf	Panel	A–B. Detected OTUs and OTUs in at least eight samples.
+Supplementary_Fig_S8	S8_accumulation_intervals.tsv	Data	A–B. Expectations and intervals at each sample number.
+Supplementary_Fig_S8	R2M3_endpoint_summary.tsv	Data	Final increments and eligibility by treatment.
+Supplementary_Fig_S8	S8_last_sample_eligibility.tsv	Data	B. Expected gain in OTUs meeting the eight-sample criterion when the last bottle is added.
+Supplementary_Fig_S8	R2M3_MENA_majority_check.tsv	Check	Verify membership at the eight-sample criterion.
+Supplementary_Fig_S10	S10A_topology.pdf	Panel	A. Nodes, links, mean degree, clustering and modularity.
+Supplementary_Fig_S10	Network_topology.tsv	Data	A. Empirical metrics from the six networks.
+Supplementary_Fig_S10	Stability/S10C-Simulation.pdf	Panel	C(i). Robustness under random and targeted removal.
+Supplementary_Fig_S10	Stability/S10C-simuRandomDelt.txt	Data	C(i). Historical random removal at 50%, unweighted, no cascade.
+Supplementary_Fig_S10	Stability/S10C-simuTargetDelt.txt	Data	C(i). Targeted removal of five hubs where available.
+Supplementary_Fig_S10	Stability/S10C_5pct_comparison.tsv	Check	C(i). The 5% rows in the archived simulations for comparison with the written method.
+Supplementary_Fig_S10	Stability/S10C-Vulnerability.pdf	Panel	C(ii). Network vulnerability.
+Supplementary_Fig_S10	Stability/S10C-EffiVulnDF.txt	Data	C(ii). Global efficiency and maximum relative drop after node removal.
+Supplementary_Fig_S10	Stability/S10C-PersistenceNodes.pdf	Panel	C(iii). Node persistence.
+Supplementary_Fig_S10	Stability/S10C-Persistence.txt	Data	C(iii). Original persistence ratios for D1 to D7.
+Supplementary_Fig_S10	Stability/S10D-largeFamily.pdf	Panel	D. Network-associated families across treatments.
+Supplementary_Fig_S10	Stability/S10D_families.tsv	Data	D. Selected counts for the ten named families shown.
+Table_S15	TableS15_sheet1_network_metrics.tsv	Data	Sheet 1. Archived network properties and random reference values.
+Table_S15	Network_topology.tsv	Check	Sheet 1. Recompute eight empirical metrics per network.
+Table_S15	Random_networks_check.tsv	Check	Sheets 1–2. Null means, sample SDs and effect sizes across 6,000 random networks.
+Table_S15	TableS15_sheet2_SES_vs_random.tsv	Data	Sheet 2. Standardized differences from random networks.
+Table_S15	TableS15_sheet3_MENA_common_n14.tsv	Data	Sheet 3. Topology in equal-size MENAP subsets.
+Table_S15	TableS15_sheet4_sign_full_sample.tsv	Data	Sheet 4. Association signs in the full-sample networks.
+Table_S15	TableS15_sheet5_sign_common_n14.tsv	Data	Sheet 5. Association signs at equal sample size.
+Table_S15	TableS15_sheet6_OTU_accumulation.tsv	Data	Sheet 6. Expected detections and eligibility in Fig. S8.
+Table_S16	Node_attributes.tsv	Data	Sheet 1. Attributes and module assignments of 1,063 nodes in large modules.
+Table_S16	Large_modules.tsv	Data	Sheet 2. Attributes and taxonomy of 283 selected node records.
+Table_S16	Node_importance.tsv	Data	Supplementary Methods S8. Gini importance of six attributes across all nodes of each network.
+Table_S16	Degree_audit.tsv	Check	Compare archived node degrees against the six edge lists.

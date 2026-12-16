@@ -1,0 +1,11 @@
+Source pool	Dilution treatment	Closest by PERMANOVA R²	Closest by centroid distance	Same closest scenario	Kendall's τ, R² ranks vs centroid-distance ranks	Closest in bootstrap resamples (%)	Other scenarios closest in bootstrap resamples (%)	Runner-up by centroid distance	Difference, runner-up minus closest	Bootstrap 95% interval, lower	Bootstrap 95% interval, upper
+2,347 OTUs detected in D0 (main analysis)	D1	Zipf	Random select	No	0.71	72.4	Zipf 27.6	Zipf	0.0041	-0.0154	0.0209
+2,347 OTUs detected in D0 (main analysis)	D3	Random select	Random select	Yes	0.9	98.5	Zipf 1.5	Zipf	0.0093	7e-04	0.0167
+2,347 OTUs detected in D0 (main analysis)	D5	Random select	Random select	Yes	0.62	100	None	Broken-stick	0.0478	0.0416	0.0506
+2,347 OTUs detected in D0 (main analysis)	D6	Random select	Random select	Yes	1	100	None	Broken-stick	0.0597	0.0526	0.0631
+2,347 OTUs detected in D0 (main analysis)	D7	Random select	Random select	Yes	1	100	None	Broken-stick	0.0668	0.0584	0.0705
+3,483 OTUs, including 1,136 not detected in D0 (alternative pool)	D1	Observed probability	Observed probability	Yes	1	97.9	Random select 2.0; Zipf 0.1	Zipf	0.0079	0.0038	0.0112
+3,483 OTUs, including 1,136 not detected in D0 (alternative pool)	D3	Random select	Random select	Yes	1	100	None	Zipf	0.0508	0.0409	0.0584
+3,483 OTUs, including 1,136 not detected in D0 (alternative pool)	D5	Random select	Random select	Yes	0.71	100	None	Broken-stick	0.0928	0.0825	0.0971
+3,483 OTUs, including 1,136 not detected in D0 (alternative pool)	D6	Random select	Random select	Yes	1	100	None	Broken-stick	0.1086	0.0999	0.1101
+3,483 OTUs, including 1,136 not detected in D0 (alternative pool)	D7	Random select	Random select	Yes	0.9	100	None	Broken-stick	0.0958	0.0852	0.0978

@@ -1,0 +1,8 @@
+Table	Sheet	Output	Rows	Columns	Match
+S12	2	Zeta/Zeta_commonN_sample_numbers.csv	6	2	TRUE
+S12	3	Zeta/Zeta_commonN_curve_summary.csv	264	12	TRUE
+S12	4	Zeta/Zeta_commonN_AIC_summary.csv	48	8	TRUE
+S12	5	Zeta/Zeta_commonN_metrics_summary.csv	216	8	TRUE
+S12	6	Zeta/Zeta_commonN_framework_probability_summary.csv	4	8	TRUE
+S12	7	Zeta/Zeta_commonN_framework_summary.csv	44	7	TRUE
+S12	8	Zeta/Zeta_commonN_trend_consistency_vs_n14.csv	216	12	TRUE

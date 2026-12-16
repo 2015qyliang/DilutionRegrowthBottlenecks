@@ -1,0 +1,29 @@
+Metric	k >= 1	k >= 2	k >= 3	k >= 5
+Total OTUs in D0	2347	2331	2267	1954
+Total OTUs in D1	3039	2770	2474	2007
+Total OTUs in D3	1270	909	747	545
+Total OTUs in D5	854	620	505	379
+Total OTUs in D6	1016	788	655	512
+Total OTUs in D7	931	575	384	251
+D1 has the largest total (1 = yes)	1	1	1	1
+Intersection: D1 only	393	472	520	673
+Rank of the D1-only set among all intersections	2	2	2	3
+Intersection: D0&D1 only	1273	1469	1354	947
+D0&D1-only set is the largest intersection (1 = yes)	1	1	1	1
+OTUs in both D0 and D1 (inclusive)	2212	2022	1755	1195
+OTUs in D1 but not D0 (inclusive)	827	748	719	812
+OTUs in D1 with 0 reads in every D0 bottle	827	737	657	548
+Intersection: all six treatments	204	132	94	63
+Intersection: D1&D3&D5&D6&D7 only	128	51	26	17
+Intersection: D3&D5&D6&D7 only	105	67	52	35
+OTUs shared only among D3-D7 (in >= 2 of them, not in D0 or D1)	257	274	264	222
+OTUs shared only among D3-D7, 0 reads in every D0 and D1 bottle	257	205	168	108
+Retained D0-abundant OTUs in D3 (%)	60.0	50.0	43.6	39.1
+Retained D0-abundant OTUs in D5 (%)	36.4	27.3	25.5	20.0
+Retained D0-abundant OTUs in D6 (%)	32.7	26.4	25.5	23.6
+Retained D0-abundant OTUs in D7 (%)	36.4	25.5	21.8	18.2
+Retained D0-rare OTUs in D3 (%)	28.7	19.1	15.8	12.4
+Retained D0-rare OTUs in D5 (%)	16.0	11.0	9.0	7.1
+Retained D0-rare OTUs in D6 (%)	19.8	13.9	10.9	8.4
+Retained D0-rare OTUs in D7 (%)	21.9	12.3	7.6	4.9
+Abundant retention > rare retention in every diluted treatment (1 = yes)	1	1	1	1

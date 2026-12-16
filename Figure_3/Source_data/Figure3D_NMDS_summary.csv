@@ -1,0 +1,2 @@
+"Distance metric","Ordination method","Dimensions","Stress","No. samples","No. OTUs","Binary distance","Input table"
+"Binary Jaccard","NMDS",2,0.0853355539453934,148,3483,TRUE,"OTUtable.txt"

@@ -1,0 +1,49 @@
+Dilution treatment	Samples in treatment	Subsets of 14 samples submitted	Networks returned	Networks summarized	Metric	Median	2.5% quantile	97.5% quantile
+D0	14			1	Nodes	415		
+D0	14			1	Links	2091		
+D0	14			1	Average degree (avgK)	10.077		
+D0	14			1	Average clustering coefficient (avgCC)	0.355		
+D0	14			1	Average path distance (APD)	6.248		
+D0	14			1	Modules	33		
+D0	14			1	Modularity	0.645		
+D0	14			1	RMT similarity threshold	0.95		
+D1	14			1	Nodes	481		
+D1	14			1	Links	1019		
+D1	14			1	Average degree (avgK)	4.237		
+D1	14			1	Average clustering coefficient (avgCC)	0.239		
+D1	14			1	Average path distance (APD)	4.602		
+D1	14			1	Modules	82		
+D1	14			1	Modularity	0.59		
+D1	14			1	RMT similarity threshold	0.84		
+D3	20	100	100	100	Nodes	173	148.5	195.5
+D3	20	100	100	100	Links	245	184.3	313
+D3	20	100	100	100	Average degree (avgK)	2.82	2.41	3.32
+D3	20	100	100	100	Average clustering coefficient (avgCC)	0.139	0.099	0.195
+D3	20	100	100	100	Average path distance (APD)	5.676	4.655	6.683
+D3	20	100	100	100	Modules	21	16	27
+D3	20	100	100	100	Modularity	0.74	0.667	0.794
+D3	20	100	100	100	RMT similarity threshold	0.72	0.69	0.74
+D5	20	100	100	100	Nodes	133	117.5	150
+D5	20	100	100	100	Links	202.5	163.4	260.5
+D5	20	100	100	100	Average degree (avgK)	3.05	2.51	3.69
+D5	20	100	100	100	Average clustering coefficient (avgCC)	0.14	0.081	0.193
+D5	20	100	100	100	Average path distance (APD)	5.236	4.47	6.607
+D5	20	100	100	100	Modules	14	10	19
+D5	20	100	100	100	Modularity	0.687	0.593	0.762
+D5	20	100	100	100	RMT similarity threshold	0.67	0.655	0.695
+D6	40	100	100	100	Nodes	97	82	109.5
+D6	40	100	100	100	Links	195.5	137.9	799.5
+D6	40	100	100	100	Average degree (avgK)	4.06	3.05	15.98
+D6	40	100	100	100	Average clustering coefficient (avgCC)	0.154	0.1	0.246
+D6	40	100	100	100	Average path distance (APD)	3.785	2.009	5.166
+D6	40	100	100	100	Modules	8	3	11
+D6	40	100	100	100	Modularity	0.538	0.218	0.666
+D6	40	100	100	100	RMT similarity threshold	0.62	0.423	0.67
+D7	40	500	119	100	Nodes	52	50	58.5
+D7	40	500	119	100	Links	468	355.5	570.5
+D7	40	500	119	100	Average degree (avgK)	17.85	14.22	21.18
+D7	40	500	119	100	Average clustering coefficient (avgCC)	0.35	0.283	0.449
+D7	40	500	119	100	Average path distance (APD)	1.671	1.6	1.748
+D7	40	500	119	100	Modules	2	2	3
+D7	40	500	119	100	Modularity	0.129	0.088	0.17
+D7	40	500	119	100	RMT similarity threshold	0.31	0.31	0.34

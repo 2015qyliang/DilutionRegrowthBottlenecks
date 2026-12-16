@@ -1,0 +1,7 @@
+Table	Sheet	Output	Rows	Columns	Match
+S11	2	TableS11_Global_Jaccard.csv	3	7	TRUE
+S11	3	TableS11_Pairwise_Jaccard.csv	15	16	TRUE
+S11	4	TableS11_Dispersion_pairwise.csv	15	8	TRUE
+S11	5	Sup_Fig_S3_GlobalStats.csv	8	5	TRUE
+S11	6	Sup_Fig_S3_PairwisePERMANOVA.csv	30	7	TRUE
+S11	7	Sup_Fig_S3_OrdinationInfo.csv	2	5	TRUE

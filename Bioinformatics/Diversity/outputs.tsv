@@ -1,0 +1,72 @@
+Target	File	Role	Content
+Figure_3	Fig3A_panel.pdf	Panel	A. OTU occurrence and variance-to-mean ratio.
+Figure_3	TableS8_sheet2_otu_level.tsv	Data	A. Occurrence counts, variance-to-mean ratios and statistical classifications.
+Figure_3	MacLaw-gamma_taylor_logn.pdf	Panel	B(i–iii). Gamma fits, Taylor’s law and lognormal fits.
+Figure_3	MacLawDataestimate.Rdata	Data	B. Recomputed model estimates and plotting objects.
+Figure_3	TableS9_Macro.csv	Data	B. Fitted parameters by treatment.
+Figure_3	AlphaPlot.pdf	Panel	C. Observed richness, Simpson, Shannon and Faith’s phylogenetic diversity.
+Figure_3	TableS10_Alpha.csv	Data	C. Four diversity measures per sample.
+Figure_3	Figure3D_NMDS.pdf	Panel	D. NMDS based on binary Jaccard dissimilarity.
+Figure_3	Figure3D_NMDS_scores.csv	Data	D. NMDS coordinates.
+Figure_3	Figure3D_NMDS_summary.csv	Data	D. NMDS stress and model summary.
+Figure_3	Figure3E-betapart.pdf	Panel	E. Binary Jaccard partition into turnover and nestedness.
+Figure_3	Figure3E-betaPart.rds	Data	E. Pairwise distance matrices for the three components.
+Figure_3	Figure3E_Adonis.csv	Data	E. PERMANOVA for each distance matrix.
+Supplementary_Fig_S2	Supplementary_Fig_S2.pdf	Panel	Common-sample-size sensitivity of dispersion and occupancy across all six treatments.
+Supplementary_Fig_S2	FigS2_commonN_summary_quantiles.csv	Data	Six dispersion and occupancy metrics summarized from 24,000 treatment-by-iteration records.
+Supplementary_Fig_S3	Sup_Fig_S3_MacroRobustness.pdf	Panel	A. Stability of macroecological parameters across 1,000 subsamples.
+Supplementary_Fig_S3	Sup_Fig_S3_MacroRobustness.csv	Data	A. Recalculated full-sample and subsampling estimates and quantiles.
+Supplementary_Fig_S3	Sup_Fig_S3_Macro_iterations.csv	Data	A. Per-treatment fitted parameters for 1,000 equal-size subsamples.
+Supplementary_Fig_S3	Sup_Fig_S3_B_NMDS_BrayCurtis.pdf	Panel	B. Bray–Curtis NMDS.
+Supplementary_Fig_S3	FigS3B_BrayCurtis_scores.csv	Data	B. Bray–Curtis coordinates by sample.
+Supplementary_Fig_S3	Sup_Fig_S3_C_PCoA_CLR_Aitchison.pdf	Panel	C. Principal coordinates based on Aitchison distance.
+Supplementary_Fig_S3	FigS3C_Aitchison_scores.csv	Data	C. Aitchison coordinates by sample.
+Supplementary_Fig_S3	Sup_Fig_S3_OrdinationInfo.csv	Data	B–C. Ordination diagnostics and zero handling.
+Supplementary_Fig_S3	Zeta/Sup_Fig_S3-zeta.pdf	Panel	D–F. Full-sample zeta diversity decay, ratios and model comparison.
+Supplementary_Fig_S3	Zeta/Zeta_full_sample.csv	Data	D–F. Archived full-sample curves and AIC by default. Optional refits use --zeta.
+Supplementary_Fig_S3	Zeta/FigS_Zeta_commonN_primary_n14.pdf	Panel	G. Zeta diversity, ratios and model AIC at n = 14.
+Supplementary_Fig_S3	Zeta/Zeta_commonN_curve_summary.csv	Data	G. Decay and retention-ratio summaries at n = 8, 10, 12 and 14.
+Supplementary_Fig_S3	Zeta/Zeta_commonN_AIC_summary.csv	Data	G. AIC distributions by model and treatment.
+Supplementary_Fig_S4	Supplementary_Fig_S4.pdf	Panel	Hill numbers at fixed depth and equal coverage.
+Supplementary_Fig_S4	fig_data_per_sample.tsv	Data	Plot values by sample for each standardization and Hill order.
+Supplementary_Fig_S4	Hill/01_sample_coverage.tsv	Data	Estimated sample coverage of each bottle.
+Supplementary_Fig_S4	Hill/05_reads_for_target_coverage.tsv	Data	Reads required for interpolation to 97.7% coverage.
+Table_S7	TableS7_Equal_coverage_intersections.tsv	Data	Sheet 11 (Equal_coverage_intersections). Equal-coverage intersections over 100 iterations.
+Table_S7	TableS7_Equal_coverage_iterations.tsv	Data	Sheet 11. Counts for 71 sets or totals at k = 1 and 2, each over 100 equal-coverage draws.
+Table_S7	TableS7_Read_threshold.tsv	Data	Sheet 12 (Read_threshold). Pooled richness and intersection sensitivity to read thresholds.
+Table_S7	TableS7_prevalence_filters.tsv	Data	Sheet 14 (Prevalence_filters). Effects of minimum occurrence thresholds.
+Table_S7	TableS7_low_count_detections.tsv	Data	Sheet 15 (Low_count_detections). Low-count detections by treatment.
+Table_S8	TableS8_sheet1_summary.tsv	Data	Sheet 1. Treatment-level dispersion summaries.
+Table_S8	TableS8_sheet2_otu_level.tsv	Data	Sheet 2. Per-OTU dispersion tests, including 9,457 treatment–OTU records.
+Table_S8	TableS8_sheet3_occurrence_bins.tsv	Data	Sheet 3. Dispersion by occurrence bin.
+Table_S8	TableS8_prevalence_filters.tsv	Data	Sheet 5. Effect of prevalence filtering on the dispersion results.
+Table_S9	TableS9_Macro.csv	Data	Sheet 1 (macroEcoFit). Gamma, Taylor’s law and lognormal parameters by treatment.
+Table_S10	TableS10_Alpha.csv	Data	1.Alpha_values. Four alpha-diversity measures per sample.
+Table_S10	TableS10_Alpha_summary.csv	Data	2.Summary_by_treatment. Descriptive statistics by treatment.
+Table_S10	TableS10_Global.csv	Data	3.Global_tests. ANOVA and Kruskal–Wallis results.
+Table_S10	TableS10_TukeyHSD.csv	Data	4.Pairwise_TukeyHSD_all. Pairwise Tukey comparisons.
+Table_S10	TableS10_Wilcoxon.csv	Data	5.Pairwise_Wilcoxon_all. Adjusted pairwise Wilcoxon tests.
+Table_S10	TableS10_sheet6_Hill_numbers_per_sample.tsv	Data	6.Hill_numbers_per_sample. Fixed-depth and equal-coverage estimates.
+Table_S10	TableS10_sheet7_Hill_numbers_tests.tsv	Data	7.Hill_numbers_tests. Comparisons among treatments and D0 versus D1.
+Table_S10	TableS10_eta2.csv	Data	Companion to 3.Global_tests. ANOVA effect sizes reported in the text.
+Table_S11	TableS11_Global_Jaccard.csv	Data	1.Global_tests_Binary-Jaccard. Global tests with binary Jaccard dissimilarity.
+Table_S11	TableS11_Pairwise_Jaccard.csv	Data	2.Pairwise_tests_Binary-Jaccard. Pairwise treatment comparisons.
+Table_S11	TableS11_Dispersion_global.csv	Data	Binary Jaccard global dispersion test. See the note in cell A19 of the fourth worksheet.
+Table_S11	TableS11_Dispersion_pairwise.csv	Data	3.Beta_dispersion_pairwise_Bi. Pairwise dispersion tests.
+Table_S11	Sup_Fig_S3_GlobalStats.csv	Data	4.Global_tests_Bray-Curtis_CLR. Global abundance-sensitive tests.
+Table_S11	Sup_Fig_S3_PairwisePERMANOVA.csv	Data	5.PairwiseTest_BrayCurtis_CLR. Pairwise PERMANOVA results.
+Table_S11	Sup_Fig_S3_OrdinationInfo.csv	Data	6.Ordination_info. Bray–Curtis and Aitchison ordination diagnostics.
+Table_S12	Zeta/Zeta_commonN_sample_numbers.csv	Data	Sample_numbers. Original sample counts by treatment.
+Table_S12	Zeta/Zeta_commonN_curve_summary.csv	Data	Curve_summary. Zeta decay and ratio curves from archived fits.
+Table_S12	Zeta/Zeta_commonN_AIC_summary.csv	Data	AIC_summary. Model AIC distributions from archived fits.
+Table_S12	Zeta/Zeta_commonN_metrics_summary.csv	Data	Metrics_summary. Zeta metrics by treatment and sample size.
+Table_S12	Zeta/Zeta_commonN_framework_probability_summary.csv	Data	Framework_probability. Iteration-level support for each pattern.
+Table_S12	Zeta/Zeta_commonN_framework_summary.csv	Data	Framework_summary. Summary across iterations for each sample size.
+Table_S12	Zeta/Zeta_commonN_trend_consistency_vs_n14.csv	Data	Trend_vs_n14. Comparison with n = 14.
+Table_S12	Zeta/Zeta_commonN_framework_by_iteration.csv	Data	Companion to Framework_summary. Estimates for individual iterations.
+Table_S7	TableS7_diversity_checks.tsv	Check	Worksheet comparisons for the data blocks computed by the diversity pipeline.
+Table_S8	TableS8_diversity_checks.tsv	Check	Worksheet comparisons for the data blocks computed by the diversity pipeline.
+Table_S9	TableS9_diversity_checks.tsv	Check	Worksheet comparisons for the data blocks computed by the diversity pipeline.
+Table_S10	TableS10_diversity_checks.tsv	Check	Worksheet comparisons for the data blocks computed by the diversity pipeline.
+Table_S11	TableS11_diversity_checks.tsv	Check	Worksheet comparisons for the data blocks computed by the diversity pipeline.
+Table_S12	TableS12_diversity_checks.tsv	Check	Worksheet comparisons for the data blocks computed by the diversity pipeline.

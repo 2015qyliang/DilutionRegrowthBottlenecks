@@ -1,0 +1,5 @@
+Table	Sheet	Output	Rows	Columns	Match
+S8	1	TableS8_sheet1_summary.tsv	6	15	TRUE
+S8	2	TableS8_sheet2_otu_level.tsv	9457	13	TRUE
+S8	3	TableS8_sheet3_occurrence_bins.tsv	24	6	TRUE
+S8	5	TableS8_prevalence_filters.tsv	24	10	TRUE

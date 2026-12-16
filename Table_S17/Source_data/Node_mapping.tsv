@@ -1,0 +1,210 @@
+OTU	Module	Group	Taxonomy	Isolate	Identity
+OTU_1211	M1	D0	Bacteroidota--Prolixibacteraceae	D732004A	96.941
+OTU_1948	M1	D0	Actinobacteriota--Streptomycetaceae	D112027B	93.674
+OTU_2056	M1	D0	Thermotogota--Petrotogaceae	Not detected	Not detected
+OTU_2085	M1	D0	Chloroflexi--uncultured__organism	Not detected	Not detected
+OTU_2110	M1	D0	Acidobacteriota--uncultured__bacterium	Not detected	Not detected
+OTU_233	M1	D0	Desulfobacterota--Desulfosarcinaceae	Not detected	Not detected
+OTU_2340	M1	D0	Synergistota--Synergistaceae	Not detected	Not detected
+OTU_2344	M1	D0	Chloroflexi--uncultured__soil__bacterium	Not detected	Not detected
+OTU_2375	M1	D0	Chloroflexi--JG30-KF-CM45	Not detected	Not detected
+OTU_254	M1	D0	Desulfobacterota--Desulfocapsaceae	Not detected	Not detected
+OTU_2605	M1	D0	Chloroflexi--Anaerolineaceae	Not detected	Not detected
+OTU_2613	M1	D0	Chloroflexi--Anaerolineaceae	Not detected	Not detected
+OTU_2689	M1	D0	Proteobacteria--Rhodospirillaceae	D735004B	90.732
+OTU_2904	M1	D0	Chloroflexi--Anaerolineaceae	Not detected	Not detected
+OTU_2910	M1	D0	Chloroflexi--Anaerolineaceae	Not detected	Not detected
+OTU_2915	M1	D0	Chloroflexi--Anaerolineaceae	Not detected	Not detected
+OTU_2924	M1	D0	Chloroflexi--Anaerolineaceae	Not detected	Not detected
+OTU_3050	M1	D0	Proteobacteria--Rhodobacteraceae	D111079A	96.287
+OTU_3128	M1	D0	Chloroflexi--Anaerolineaceae	Not detected	Not detected
+OTU_3181	M1	D0	Proteobacteria--Sphingomonadaceae	D115023D	98.515
+OTU_545	M1	D0	Myxococcota--Sandaracinaceae	Not detected	Not detected
+OTU_645	M1	D0	Latescibacterota--uncultured__bacterium	Not detected	Not detected
+OTU_1018	M2	D0	Bacteroidota--Lentimicrobiaceae	D105048	87.47
+OTU_138	M2	D0	Desulfobacterota--Desulfocapsaceae	Not detected	Not detected
+OTU_1385	M2	D0	Bacteroidota--Marinifilaceae	D717016A	95.991
+OTU_1685	M2	D0	Bacteroidota--Marinilabiliaceae	D717016A	87.678
+OTU_1793	M2	D0	Bacteroidota--Cyclobacteriaceae	D101115	100
+OTU_1938	M2	D0	Actinobacteriota--Bogoriellaceae	D115019	94.673
+OTU_1956	M2	D0	Actinobacteriota--uncultured	D112027B	88.02
+OTU_2301	M2	D0	Firmicutes--uncultured	Not detected	Not detected
+OTU_2473	M2	D0	Synergistota--Synergistaceae	Not detected	Not detected
+OTU_2525	M2	D0	Thermotogota--Petrotogaceae	Not detected	Not detected
+OTU_2547	M2	D0	Synergistota--Synergistaceae	Not detected	Not detected
+OTU_2811	M2	D0	Actinobacteriota--uncultured	D636008	88.564
+OTU_2817	M2	D0	Chloroflexi--Anaerolineaceae	Not detected	Not detected
+OTU_2974	M2	D0	Firmicutes--Thermotaleaceae	Not detected	Not detected
+OTU_2977	M2	D0	Firmicutes--Clostridiaceae	A357	90.842
+OTU_3041	M2	D0	Firmicutes--Clostridiaceae	A357	91.584
+OTU_3095	M2	D0	Firmicutes--Clostridiisalibacter	Not detected	Not detected
+OTU_3107	M2	D0	Firmicutes--Anaerovoracaceae	Not detected	Not detected
+OTU_3291	M2	D0	Firmicutes--uncultured	Not detected	Not detected
+OTU_3345	M2	D0	Firmicutes--uncultured	Not detected	Not detected
+OTU_3381	M2	D0	Synergistota--Synergistaceae	Not detected	Not detected
+OTU_3391	M2	D0	Firmicutes--Izemoplasmataceae	Not detected	Not detected
+OTU_430	M2	D0	Proteobacteria--Comamonadaceae	D106022	91.163
+OTU_634	M2	D0	Proteobacteria--Halomonadaceae	D108046A	99.767
+OTU_141	M3	D0	Firmicutes--Exiguobacteraceae	D714008A	100
+OTU_1696	M3	D0	Bacteroidota--Bacteroidetes__BD2-2	D722001	93.868
+OTU_1698	M3	D0	Bacteroidota--Prolixibacteraceae	A137	95.755
+OTU_1967	M3	D0	Actinobacteriota--Nocardioidaceae	A290	97.555
+OTU_2014	M3	D0	Fusobacteriota--Fusobacteriaceae	Not detected	Not detected
+OTU_2042	M3	D0	Firmicutes--livecontrolB21	Not detected	Not detected
+OTU_2105	M3	D0	Fusobacteriota--Fusobacteriaceae	Not detected	Not detected
+OTU_2187	M3	D0	Patescibacteria--uncultured__bacterium	Not detected	Not detected
+OTU_2328	M3	D0	Synergistota--Synergistaceae	Not detected	Not detected
+OTU_2339	M3	D0	Firmicutes--Guggenheimella	Not detected	Not detected
+OTU_2401	M3	D0	Chloroflexi--uncultured__organism	Not detected	Not detected
+OTU_2625	M3	D0	Chloroflexi--Anaerolineaceae	Not detected	Not detected
+OTU_2664	M3	D0	Proteobacteria--Rhodobacteraceae	D734005B	100
+OTU_2763	M3	D0	Firmicutes--Clostridiaceae	A357	88.642
+OTU_2958	M3	D0	Proteobacteria--Rhodobacteraceae	A517	97.525
+OTU_3282	M3	D0	Firmicutes--Dethiosulfatibacteraceae	Not detected	Not detected
+OTU_3297	M3	D0	Firmicutes--uncultured	Not detected	Not detected
+OTU_3301	M3	D0	Firmicutes--Peptostreptococcaceae	A564	87.379
+OTU_3418	M3	D0	Firmicutes--Peptostreptococcaceae	Not detected	Not detected
+OTU_495	M3	D0	Proteobacteria--Halomonadaceae	D627021	100
+OTU_848	M3	D0	Firmicutes--uncultured	Not detected	Not detected
+OTU_90	M3	D0	Fermentibacterota--Fermentibacteraceae	Not detected	Not detected
+OTU_941	M3	D0	Bacteroidota--Marinifilaceae	D720001A	100
+OTU_1164	M4	D0	Bacteroidota--Bacteroidetes__BD2-2	D705008A	89.387
+OTU_2029	M4	D0	Patescibacteria--uncultured__bacterium	Not detected	Not detected
+OTU_3076	M4	D0	Proteobacteria--Sphingomonadaceae	D107092	93.812
+OTU_632	M4	D0	Actinobacteriota--67-14	Not detected	Not detected
+OTU_1004	M1	D1	Bacteroidota--Prolixibacteraceae	D107084	90.353
+OTU_1030	M1	D1	Bacteroidota--Prolixibacteraceae	D510014	94.34
+OTU_1033	M1	D1	Bacteroidota--Prolixibacteraceae	D732004A	92.254
+OTU_1042	M1	D1	Bacteroidota--Marinifilaceae	D720001A	94.104
+OTU_1049	M1	D1	Bacteroidota--Prolixibacteraceae	D111070	92.925
+OTU_1052	M1	D1	Bacteroidota--Prolixibacteraceae	D732004A	93.882
+OTU_1057	M1	D1	Bacteroidota--Marinifilaceae	D720001A	90.845
+OTU_1073	M1	D1	Bacteroidota--Lentimicrobiaceae	D104049F	87.324
+OTU_1103	M1	D1	Bacteroidota--Lentimicrobiaceae	D104049F	87.559
+OTU_1258	M1	D1	Bacteroidota--Lentimicrobiaceae	D732004A	90.353
+OTU_2101	M1	D1	Firmicutes--Oscillospiraceae	Not detected	Not detected
+OTU_2107	M1	D1	Firmicutes--uncultured	Not detected	Not detected
+OTU_2137	M1	D1	Firmicutes--Guggenheimella	Not detected	Not detected
+OTU_2468	M1	D1	Cloacimonadota--MSBL8	Not detected	Not detected
+OTU_2679	M1	D1	Firmicutes--Dethiosulfatibacteraceae	D304019A	87.379
+OTU_2691	M1	D1	Firmicutes--GoM-GC232-4463-Bac1	Not detected	Not detected
+OTU_2704	M1	D1	Firmicutes--Dethiosulfatibacteraceae	Not detected	Not detected
+OTU_3051	M1	D1	Firmicutes--JTB215	Not detected	Not detected
+OTU_3306	M1	D1	Firmicutes--Fusibacteraceae	D304019A	87.622
+OTU_3362	M1	D1	Firmicutes--Izemoplasmataceae	Not detected	Not detected
+OTU_3372	M1	D1	Firmicutes--Izemoplasmataceae	Not detected	Not detected
+OTU_822	M1	D1	Firmicutes--Dethiosulfatibacteraceae	Not detected	Not detected
+OTU_1121	M2	D1	Bacteroidota--Prolixibacteraceae	D705008A	93.632
+OTU_1190	M2	D1	Cloacimonadota--MSBL8	Not detected	Not detected
+OTU_12	M2	D1	Cloacimonadota--MSBL8	Not detected	Not detected
+OTU_1209	M2	D1	Bacteroidota--Lentimicrobiaceae	D510014	87.264
+OTU_1211	M2	D1	Bacteroidota--Prolixibacteraceae	D732004A	96.941
+OTU_1224	M2	D1	Bacteroidota--Prolixibacteraceae	D732004A	93.396
+OTU_1260	M2	D1	Bacteroidota--Lentimicrobiaceae	D733002	87.765
+OTU_13	M2	D1	Cloacimonadota--LK-44f	Not detected	Not detected
+OTU_1340	M2	D1	Bacteroidota--Marinilabiliaceae	D732004A	91.335
+OTU_1799	M2	D1	Firmicutes--Izemoplasmataceae	Not detected	Not detected
+OTU_2102	M2	D1	SAR324__clade(Marine__group__B)--uncultured__bacterium	Not detected	Not detected
+OTU_2111	M2	D1	Firmicutes--GoM-GC232-4463-Bac1	D304019A	87.379
+OTU_2153	M2	D1	Firmicutes--Izemoplasmataceae	Not detected	Not detected
+OTU_2274	M2	D1	Cyanobacteria--uncultured__bacterium	Not detected	Not detected
+OTU_2595	M2	D1	Firmicutes--Dethiosulfatibacteraceae	Not detected	Not detected
+OTU_2616	M2	D1	Firmicutes--livecontrolB21	Not detected	Not detected
+OTU_2624	M2	D1	Firmicutes--Dethiosulfatibacteraceae	Not detected	Not detected
+OTU_2754	M2	D1	Firmicutes--Izemoplasmataceae	Not detected	Not detected
+OTU_2888	M2	D1	Firmicutes--Dethiosulfatibacteraceae	Not detected	Not detected
+OTU_2926	M2	D1	Firmicutes--uncultured	Not detected	Not detected
+OTU_3112	M2	D1	Cloacimonadota--LK-44f	Not detected	Not detected
+OTU_3282	M2	D1	Firmicutes--Dethiosulfatibacteraceae	Not detected	Not detected
+OTU_3286	M2	D1	Firmicutes--Izemoplasmataceae	Not detected	Not detected
+OTU_3287	M2	D1	Firmicutes--Dethiosulfatibacteraceae	Not detected	Not detected
+OTU_396	M2	D1	Spirochaetota--Spirochaetaceae	Not detected	Not detected
+OTU_4	M2	D1	Cloacimonadota--MSBL8	Not detected	Not detected
+OTU_60	M2	D1	Fermentibacterota--Fermentibacteraceae	Not detected	Not detected
+OTU_672	M2	D1	Firmicutes--Izemoplasmataceae	Not detected	Not detected
+OTU_689	M2	D1	Firmicutes--Izemoplasmataceae	Not detected	Not detected
+OTU_796	M2	D1	Firmicutes--Izemoplasmataceae	Not detected	Not detected
+OTU_797	M2	D1	Firmicutes--Izemoplasmataceae	Not detected	Not detected
+OTU_798	M2	D1	Firmicutes--Izemoplasmataceae	Not detected	Not detected
+OTU_799	M2	D1	Firmicutes--Izemoplasmataceae	Not detected	Not detected
+OTU_800	M2	D1	Firmicutes--Izemoplasmataceae	Not detected	Not detected
+OTU_801	M2	D1	Firmicutes--Izemoplasmataceae	Not detected	Not detected
+OTU_802	M2	D1	Firmicutes--Izemoplasmataceae	Not detected	Not detected
+OTU_952	M2	D1	Bacteroidota--Prolixibacteraceae	D715006	100
+OTU_1163	M3	D1	Bacteroidota--Bacteroidetes__vadinHA17	D717016A	92.925
+OTU_1408	M3	D1	Bacteroidota--Marinilabiliaceae	D307045	92.254
+OTU_2158	M3	D1	Firmicutes--Fusibacteraceae	Not detected	Not detected
+OTU_2309	M3	D1	Firmicutes--livecontrolB21	Not detected	Not detected
+OTU_2365	M3	D1	Firmicutes--Dethiosulfatibacteraceae	Not detected	Not detected
+OTU_2659	M3	D1	Actinobacteriota--uncultured	D636008	87.775
+OTU_3330	M3	D1	Firmicutes--uncultured	D304019A	87.948
+OTU_1011	M1	D3	Bacteroidota--Prolixibacteraceae	D619003B	100
+OTU_1014	M1	D3	Bacteroidota--Marinifilaceae	D722001	95.755
+OTU_1234	M1	D3	Bacteroidota--Prolixibacteraceae	D721004B	92.235
+OTU_2763	M1	D3	Firmicutes--Clostridiaceae	A357	88.642
+OTU_2926	M1	D3	Firmicutes--uncultured	Not detected	Not detected
+OTU_572	M1	D3	Firmicutes--uncultured	Not detected	Not detected
+OTU_1183	M2	D3	Bacteroidota--Prolixibacteraceae	D732004A	93.868
+OTU_1488	M2	D3	Bacteroidota--Prolixibacteraceae	D738002B	92.689
+OTU_2022	M2	D3	Proteobacteria--Pseudoalteromonadaceae	D730003A	94.788
+OTU_2314	M2	D3	Fusobacteriota--Fusobacteriaceae	Not detected	Not detected
+OTU_2859	M2	D3	Firmicutes--JTB215	Not detected	Not detected
+OTU_3343	M2	D3	Firmicutes--Peptostreptococcaceae	A564	86.645
+OTU_1025	M4	D3	Bacteroidota--Lentimicrobiaceae	D737007	88.18
+OTU_1044	M4	D3	Bacteroidota--Marinilabiliaceae	D104049F	91.509
+OTU_1062	M4	D3	Bacteroidota--Prolixibacteraceae	D732004A	96.934
+OTU_1211	M4	D3	Bacteroidota--Prolixibacteraceae	D732004A	96.941
+OTU_2292	M4	D3	Firmicutes--livecontrolB21	Not detected	Not detected
+OTU_528	M4	D3	Proteobacteria--Vibrionaceae	D738002A	96.737
+OTU_1076	M5	D3	Bacteroidota--Marinifilaceae	D720001A	95.283
+OTU_1097	M5	D3	Bacteroidota--Prolixibacteraceae	D109044B	96.226
+OTU_161	M5	D3	Desulfobacterota--Desulfobulbaceae	Not detected	Not detected
+OTU_3402	M5	D3	Firmicutes--JTB215	Not detected	Not detected
+OTU_763	M5	D3	Proteobacteria--Vibrionaceae	D520045B	97.203
+OTU_1372	M1	D5	Bacteroidota--Prolixibacteraceae	D721004B	95.283
+OTU_2651	M1	D5	Firmicutes--Fusibacteraceae	Not detected	Not detected
+OTU_396	M1	D5	Spirochaetota--Spirochaetaceae	Not detected	Not detected
+OTU_519	M1	D5	Proteobacteria--Vibrionaceae	D520045B	96.97
+OTU_743	M1	D5	Proteobacteria--Vibrionaceae	D515015	97.442
+OTU_757	M1	D5	Proteobacteria--Vibrionaceae	D622004A	96.037
+OTU_1054	M3	D5	Bacteroidota--Marinilabiliaceae	D721004B	91.765
+OTU_1122	M3	D5	Bacteroidota--Bacteroidaceae	Not detected	Not detected
+OTU_1484	M3	D5	Firmicutes--Lachnospiraceae	Not detected	Not detected
+OTU_2163	M3	D5	Fusobacteriota--Fusobacteriaceae	Not detected	Not detected
+OTU_2368	M3	D5	Proteobacteria--Vibrionaceae	D738004B	91.841
+OTU_2480	M3	D5	Proteobacteria--Vibrionaceae	D738004B	88.345
+OTU_2642	M3	D5	Firmicutes--Anaerovoracaceae	Not detected	Not detected
+OTU_2896	M3	D5	Firmicutes--Peptostreptococcaceae	Not detected	Not detected
+OTU_785	M3	D5	Proteobacteria--Vibrionaceae	D738002A	96.503
+OTU_1177	M2	D6	Bacteroidota--Marinifilaceae	D720001A	94.353
+OTU_1312	M2	D6	Bacteroidota--Marinifilaceae	D714002A	96.226
+OTU_2044	M2	D6	Bacteroidota--Prolixibacteraceae	D726006A	93.515
+OTU_2325	M2	D6	Fusobacteriota--Fusobacteriaceae	Not detected	Not detected
+OTU_3122	M2	D6	Actinobacteriota--Eggerthellaceae	Not detected	Not detected
+OTU_3455	M2	D6	Firmicutes--Anaerovoracaceae	Not detected	Not detected
+OTU_770	M2	D6	Proteobacteria--Shewanellaceae	D738002A	92.075
+OTU_2163	M3	D6	Fusobacteriota--Fusobacteriaceae	Not detected	Not detected
+OTU_2396	M3	D6	Proteobacteria--Rhodospirillaceae	D103039A	87.835
+OTU_2480	M3	D6	Proteobacteria--Vibrionaceae	D738004B	88.345
+OTU_3064	M3	D6	Actinobacteriota--Coriobacteriaceae	Not detected	Not detected
+OTU_3441	M3	D6	Firmicutes--Dethiosulfatibacteraceae	Not detected	Not detected
+OTU_561	M3	D6	Proteobacteria--Vibrionaceae	D502008B	90.909
+OTU_706	M3	D6	Spirochaetota--Spirochaetaceae	Not detected	Not detected
+OTU_1825	M5	D6	Bacteroidota--Prolixibacteraceae	D721004B	95.991
+OTU_2757	M5	D6	Firmicutes--Fusibacteraceae	Not detected	Not detected
+OTU_3119	M5	D6	Bacteroidota--Prolixibacteraceae	D726006A	94.805
+OTU_528	M5	D6	Proteobacteria--Vibrionaceae	D738002A	96.737
+OTU_600	M5	D6	Spirochaetota--Spirochaetaceae	Not detected	Not detected
+OTU_605	M5	D6	Proteobacteria--Vibrionaceae	D309043C	97.669
+OTU_611	M5	D6	Firmicutes--Erysipelotrichaceae	Not detected	Not detected
+OTU_737	M5	D6	Proteobacteria--Vibrionaceae	D738002A	96.97
+OTU_948	M5	D6	Bacteroidota--Lentimicrobiaceae	D104049F	88.084
+OTU_1014	M1	D7	Bacteroidota--Marinifilaceae	D722001	95.755
+OTU_1142	M1	D7	Bacteroidota--Prolixibacteraceae	D715006	94.104
+OTU_1177	M1	D7	Bacteroidota--Marinifilaceae	D720001A	94.353
+OTU_1784	M1	D7	Bacteroidota--Prolixibacteraceae	D726006A	93.396
+OTU_2044	M1	D7	Bacteroidota--Prolixibacteraceae	D726006A	93.515
+OTU_2607	M1	D7	Firmicutes--Defluviitaleaceae	Not detected	Not detected
+OTU_3107	M1	D7	Firmicutes--Anaerovoracaceae	Not detected	Not detected
+OTU_501	M1	D7	Firmicutes--Exiguobacteraceae	D701010A	97.203
+OTU_503	M1	D7	Firmicutes--Exiguobacteraceae	D714008A	95.804

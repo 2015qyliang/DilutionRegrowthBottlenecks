@@ -1,0 +1,4 @@
+Presence rule	Total OTUs in D0	Total OTUs in D1	D1 / D0	Intersection: D1 only	Intersection: D0&D1 (inclusive)	Intersection: all six treatments
+Detection needs >= 1 read in a bottle	2347	3039	1.29484448231785	393	2212	204
+Detection needs >= 2 reads in a bottle	1810	2210	1.22099447513812	732	1244	90
+Detection needs >= 5 reads in a bottle	974	904	0.928131416837782	435	375	47

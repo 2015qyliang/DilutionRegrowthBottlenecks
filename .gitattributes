@@ -1,0 +1,7 @@
+# Checksums refer to the distributed bytes, including text line endings.
+* -text
+*.pdf binary
+*.gz binary
+*.zip binary
+*.xlsx binary
+*.rds binary

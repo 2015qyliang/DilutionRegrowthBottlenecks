@@ -1,0 +1,5 @@
+Table	Sheet	Output	Rows	Columns	Match
+S7	Equal_coverage_intersections	TableS7_Equal_coverage_intersections.tsv	142	5	TRUE
+S7	Read_threshold	TableS7_Read_threshold.tsv	3	7	TRUE
+S7	Prevalence_filters	TableS7_prevalence_filters.tsv	28	5	TRUE
+S7	Low_count_detections	TableS7_low_count_detections.tsv	6	15	TRUE

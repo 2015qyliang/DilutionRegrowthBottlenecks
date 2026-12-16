@@ -1,0 +1,6 @@
+Occupancy	Class
+occupancy = 1	Persistent
+0.5 < occupancy < 1	High
+0.25 < occupancy <= 0.5	Intermediate
+0 < occupancy <= 0.25	Transient
+occupancy = 0	Lost

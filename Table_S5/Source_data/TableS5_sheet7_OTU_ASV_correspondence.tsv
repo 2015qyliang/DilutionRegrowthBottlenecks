@@ -1,0 +1,7 @@
+ASV set	No. ASVs	D0-defined OTU class	No. OTUs	OTUs with an ASV within 97% identity (%)	Share of the class's D0 reads in these OTUs (%)
+ASVs, DADA2 (pseudo-pooled)	1981	D0-abundant	110	95.5	99.2
+ASVs, DADA2 (pseudo-pooled)	1981	D0-rare	2237	39.3	68.5
+ASVs, DADA2 (pseudo-pooled)	1981	not detected in D0	1136	16.3	
+ASVs, UNOISE (minimum size 2)	21461	D0-abundant	110	100	100
+ASVs, UNOISE (minimum size 2)	21461	D0-rare	2237	81.4	95.9
+ASVs, UNOISE (minimum size 2)	21461	not detected in D0	1136	50.2	

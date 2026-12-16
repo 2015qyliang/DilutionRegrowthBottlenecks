@@ -1,0 +1,63 @@
+Target	File	Role	Content
+Figure_2	Figure_2A.pdf	Panel	A. D0 rank-abundance profile and five fitted models
+Figure_2	RankAbundanceFit_D0pool.txt	Data	A. Integer mean read counts and fitted counts by OTU
+Figure_2	TableS3_scenarios.tsv	Data	B. Scenario codes and weighting rules for the hand-drawn schematic
+Figure_2	TableS3_sampling_stages.tsv	Data	B. Sequential sampling fractions and seed offsets
+Figure_2	Fig2C_panel.pdf	Panel	C. Observed versus simulated founder-entry comparisons
+Figure_2	Fig2C_values.tsv	Data	C. Seven scenarios per treatment from the S4 statistics
+Figure_2	Fig2D_i_ii.pdf	Panel	D(i–ii). Retention and occupancy by D0-defined OTU class
+Figure_2	Fig2Diii_share_D0abundant.pdf	Panel	D(iii). Read shares of the abundant D0 OTUs
+Figure_2	Fig2D_retention_summary.csv	Data	D(i). Retention and mean occupancy
+Figure_2	Fig2D_occupancy_class_summary.csv	Data	D(ii). Occupancy class frequencies
+Figure_2	Fig2Diii_share_summary.tsv	Data	D(iii). Per-treatment mean shares, intervals and tests
+Figure_2	Neutral_share_test_by_treatment.tsv	Data	D(iii). D0 reference shares and bottle-level statistical comparisons
+Figure_2	Figure2E_UpSet_main_with_inset.pdf	Panel	E. Intersections across the six treatments
+Figure_2	Figure2E_set_sizes.csv	Data	E. Treatment-level richness
+Figure_2	Figure2E_main_plot_intersections.csv	Data	E. Displayed intersections and plot IDs
+Figure_2	Figure2E_all_intersections.csv	Data	E. All intersection sizes and OTU lists in plotting order
+Supplementary_Fig_S1	FigS1A_panel.pdf	Panel	A. Binary Jaccard ordinations using the alternative pool
+Supplementary_Fig_S1	FigS1A_coordinates.csv	Data	A. Observed and simulated coordinates from the saved memberships
+Supplementary_Fig_S1	FigS1B.pdf	Panel	B. OTU fate by treatment under replicate subsampling
+Supplementary_Fig_S1	Summary_framework_by_treatment.csv	Data	B. Treatment summaries from archived draws or --resample
+Supplementary_Fig_S1	FigS1C.pdf	Panel	C. Class contrasts under replicate subsampling
+Supplementary_Fig_S1	Summary_framework_contrast.csv	Data	C. Class contrasts from archived draws or --resample
+Supplementary_Fig_S1	FigS1D.pdf	Panel	D. Intersection and occupancy sensitivity
+Supplementary_Fig_S1	Equalized_replicate_summary.csv	Data	D. Separate n = 14 series from archived draws or --resample
+Supplementary_Fig_S1	Occupancy_threshold_summary.csv	Data	D. Original panel summary or --resample
+Table_S2	TableS2_model_comparison.tsv	Data	Sheet 1. Five D0 fits with parameters and model criteria at reported precision
+Table_S2	TableS2_D0pool.tsv	Data	Sheet 1. Unrounded fits and the additional 3,483-OTU comparison
+Table_S3	TableS3_scenarios.tsv	Data	Sheet 1. Seven scenarios, weighting rules and simulation counts
+Table_S3	TableS3_sampling_stages.tsv	Data	Sheet 1. Five sampling stages and sample fractions
+Table_S3	TableS3_draw_counts.tsv	Data	Sheet 1. Membership matrix dimensions for both source pools
+Table_S4	TableS4_sheet1_D0pool.tsv	Data	Sheet 1. D0-pool comparisons from the archive or --statistics
+Table_S4	TableS4_sheet2_centroid_distance.tsv	Data	Sheet 2. D0-pool centroid distances and bootstrap results from the archive or --statistics
+Table_S4	TableS4_sheet3_ranking_summary.tsv	Data	Sheet 3. Rankings for both pools from the archive or --statistics
+Table_S4	TableS4_sheet4_alternative_pool.tsv	Data	Sheet 4. Alternative-pool centroid comparisons from the archive or --statistics
+Table_S5	TableS5_sheet1_definition.tsv	Data	Sheet 1. D0 class definitions and OTU counts
+Table_S5	TableS5_sheet2_occupancy.tsv	Data	Sheet 2. Occupancy class boundaries
+Table_S5	TableS5_sheet3_fate.tsv	Data	Sheet 3. Fate, occupancy and relative abundance of D0 OTUs by treatment
+Table_S5	TableS5_sheet4_Effective_founder_number.tsv	Data	Sheet 4. Effective founder number with bootstrap intervals
+Table_S5	TableS5_sheet5_ASV_fate.tsv	Data	Sheet 5. Retention and fate across feature definitions and read depths
+Table_S5	TableS5_sheet6_ASV_read_shares.tsv	Data	Sheet 6. Read-share sensitivity across feature definitions and read depths
+Table_S5	TableS5_sheet7_OTU_ASV_correspondence.tsv	Data	Sheet 7. Correspondence with the two ASV sets using archived matches or --align
+Table_S6	TableS6_sheet1_intersections.tsv	Data	Sheet 1. All 60 non-empty treatment combinations in workbook order
+Table_S6	TableS6_sheet2_memberships.tsv	Data	Sheet 2. Per-OTU treatment indicators, intersection IDs and membership types
+Table_S6	TableS6_sheet3_taxonomy.tsv	Data	Sheet 3. Archived taxonomic assignments for all 3,483 OTUs
+Table_S7	Intersections/Sample_numbers.csv	Data	Sheet 2. Sample counts by treatment
+Table_S7	Intersections/Analysis_parameters.csv	Data	Sheet 3. Replicate grid, treatment order, detection rule and seed
+Table_S7	Intersections/Observed_full_data.csv	Data	Sheet 4. Observed OTU richness and intersections
+Table_S7	Intersections/Equalized_summary_all_n.csv	Data	Sheet 5. Distributions at four common sample sizes
+Table_S7	Intersections/Trend_vs_n14.csv	Data	Sheet 6. Common sample sizes compared with 14 replicates
+Table_S7	Intersections/Framework_by_iteration.csv	Data	Sheet 7. Richness rank and presence checks for 4,000 draws
+Table_S7	Intersections/Framework_summary.csv	Data	Sheet 8. Summary of the repeated draws
+Table_S7	Intersections/Occupancy_threshold_summary.csv	Data	Sheet 9. Occupancy and minimum-replicate thresholds
+Table_S7	Intersections/Full_equalized_iterations.csv	Data	Sheet 10. All 72,000 regenerated draw-by-metric records
+Table_S7	TableS7_ASV_intersections.tsv	Data	Sheet 13. Intersection sensitivity to OTU and ASV definitions
+Table_S8	TableS8_ASV_overdispersion.tsv	Data	Sheet 4. Among-replicate dispersion by feature definition and read depth
+Table_S2	Founder_entry_checks.tsv	Check	Data-block comparisons for Tables S2 through S8 from the founder-entry pipeline.
+Table_S3	Founder_entry_checks.tsv	Check	Data-block comparisons for Tables S2 through S8 from the founder-entry pipeline.
+Table_S4	Founder_entry_checks.tsv	Check	Data-block comparisons for Tables S2 through S8 from the founder-entry pipeline.
+Table_S5	Founder_entry_checks.tsv	Check	Data-block comparisons for Tables S2 through S8 from the founder-entry pipeline.
+Table_S6	Founder_entry_checks.tsv	Check	Data-block comparisons for Tables S2 through S8 from the founder-entry pipeline.
+Table_S7	Founder_entry_checks.tsv	Check	Data-block comparisons for Tables S2 through S8 from the founder-entry pipeline.
+Table_S8	Founder_entry_checks.tsv	Check	Data-block comparisons for Tables S2 through S8 from the founder-entry pipeline.

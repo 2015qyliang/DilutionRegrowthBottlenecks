@@ -1,0 +1,49 @@
+Method	Edge selection	Dilution treatment	Samples	OTUs tested	Nodes	Edges	Positive edges	Negative edges	Negative edges (%)	Modularity
+MENA (Pearson correlation, RMT threshold, iDIRECT)	RMT threshold 0.95	D0	14		415	2091	1135	956	45.7	0.645
+MENA (Pearson correlation, RMT threshold, iDIRECT)	RMT threshold 0.84	D1	14		481	1019	890	129	12.7	0.59
+MENA (Pearson correlation, RMT threshold, iDIRECT)	RMT threshold 0.78	D3	20		144	197	46	151	76.6	0.676
+MENA (Pearson correlation, RMT threshold, iDIRECT)	RMT threshold 0.77	D5	20		121	176	30	146	83	0.597
+MENA (Pearson correlation, RMT threshold, iDIRECT)	RMT threshold 0.97	D6	40		120	268	1	267	99.6	0.433
+MENA (Pearson correlation, RMT threshold, iDIRECT)	RMT threshold 0.94	D7	40		46	98	0	98	100	0.326
+SparCC (FastSpar)	|rho| >= 0.5, P <= 0.001	D0	14	732	505	13450	6978	6472	48.1	0.46
+SparCC (FastSpar)	|rho| >= 0.5, P <= 0.001	D1	14	467	320	1423	881	542	38.1	0.433
+SparCC (FastSpar)	|rho| >= 0.5, P <= 0.001	D3	20	129	66	107	85	22	20.6	0.705
+SparCC (FastSpar)	|rho| >= 0.5, P <= 0.001	D5	20	122	67	145	116	29	20	0.566
+SparCC (FastSpar)	|rho| >= 0.5, P <= 0.001	D6	40	118	83	139	124	15	10.8	0.72
+SparCC (FastSpar)	|rho| >= 0.5, P <= 0.001	D7	40	75	56	137	118	19	13.9	0.548
+SparCC (FastSpar)	|rho| >= 0.6, P <= 0.001	D0	14	732	388	7440	3913	3527	47.4	0.462
+SparCC (FastSpar)	|rho| >= 0.6, P <= 0.001	D1	14	467	251	976	609	367	37.6	0.461
+SparCC (FastSpar)	|rho| >= 0.6, P <= 0.001	D3	20	129	48	75	62	13	17.3	0.678
+SparCC (FastSpar)	|rho| >= 0.6, P <= 0.001	D5	20	122	58	111	96	15	13.5	0.548
+SparCC (FastSpar)	|rho| >= 0.6, P <= 0.001	D6	40	118	52	69	69	0	0	0.755
+SparCC (FastSpar)	|rho| >= 0.6, P <= 0.001	D7	40	75	42	72	66	6	8.3	0.662
+SparCC (FastSpar)	|rho| >= 0.7, P <= 0.001	D0	14	732	249	2786	1438	1348	48.4	0.456
+SparCC (FastSpar)	|rho| >= 0.7, P <= 0.001	D1	14	467	162	452	297	155	34.3	0.53
+SparCC (FastSpar)	|rho| >= 0.7, P <= 0.001	D3	20	129	33	41	36	5	12.2	0.669
+SparCC (FastSpar)	|rho| >= 0.7, P <= 0.001	D5	20	122	39	52	49	3	5.8	0.562
+SparCC (FastSpar)	|rho| >= 0.7, P <= 0.001	D6	40	118	24	23	23	0	0	0.72
+SparCC (FastSpar)	|rho| >= 0.7, P <= 0.001	D7	40	75	27	26	26	0	0	0.818
+SparCC (FastSpar)	|rho| >= 0.8, P <= 0.001	D0	14	732	124	717	383	334	46.6	0.462
+SparCC (FastSpar)	|rho| >= 0.8, P <= 0.001	D1	14	467	67	114	79	35	30.7	0.581
+SparCC (FastSpar)	|rho| >= 0.8, P <= 0.001	D3	20	129	13	14	14	0	0	0.614
+SparCC (FastSpar)	|rho| >= 0.8, P <= 0.001	D5	20	122	12	8	8	0	0	0.636
+SparCC (FastSpar)	|rho| >= 0.8, P <= 0.001	D6	40	118	10	6	6	0	0	0.72
+SparCC (FastSpar)	|rho| >= 0.8, P <= 0.001	D7	40	75	11	6	6	0	0	0.775
+SPIEC-EASI (MB, StARS)	StARS threshold 0.01	D0	14	732	606	770	449	321	41.7	0.819
+SPIEC-EASI (MB, StARS)	StARS threshold 0.01	D1	14	467	116	88	68	20	22.7	0.915
+SPIEC-EASI (MB, StARS)	StARS threshold 0.01	D3	20	130	34	22	19	3	13.6	0.884
+SPIEC-EASI (MB, StARS)	StARS threshold 0.01	D5	20	123	44	33	30	3	9.1	0.843
+SPIEC-EASI (MB, StARS)	StARS threshold 0.01	D6	40	118	76	63	61	2	3.2	0.902
+SPIEC-EASI (MB, StARS)	StARS threshold 0.01	D7	40	75	21	13	13	0	0	0.793
+SPIEC-EASI (MB, StARS)	StARS threshold 0.025	D0	14	732	732	2616	1438	1178	45	0.512
+SPIEC-EASI (MB, StARS)	StARS threshold 0.025	D1	14	467	467	893	535	358	40.1	0.619
+SPIEC-EASI (MB, StARS)	StARS threshold 0.025	D3	20	130	63	55	39	16	29.1	0.836
+SPIEC-EASI (MB, StARS)	StARS threshold 0.025	D5	20	123	78	67	56	11	16.4	0.857
+SPIEC-EASI (MB, StARS)	StARS threshold 0.025	D6	40	118	102	121	104	17	14	0.793
+SPIEC-EASI (MB, StARS)	StARS threshold 0.025	D7	40	75	58	62	61	1	1.6	0.796
+SPIEC-EASI (MB, StARS)	StARS threshold 0.05	D0	14	732	732	6157	3311	2846	46.2	0.36
+SPIEC-EASI (MB, StARS)	StARS threshold 0.05	D1	14	467	467	2174	1220	954	43.9	0.384
+SPIEC-EASI (MB, StARS)	StARS threshold 0.05	D3	20	130	115	134	95	39	29.1	0.742
+SPIEC-EASI (MB, StARS)	StARS threshold 0.05	D5	20	123	110	145	102	43	29.7	0.705
+SPIEC-EASI (MB, StARS)	StARS threshold 0.05	D6	40	118	117	201	154	47	23.4	0.642
+SPIEC-EASI (MB, StARS)	StARS threshold 0.05	D7	40	75	71	101	87	14	13.9	0.696

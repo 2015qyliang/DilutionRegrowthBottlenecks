@@ -1,0 +1,40 @@
+Target	File	Role	Content
+Figure_4	Figure4A.pdf	Panel	A. Relative contributions of five assembly processes.
+Figure_4	Figure4B.pdf	Panel	B. HoS, DR and DL means with descriptive standard errors.
+Figure_4	Figure4C.pdf	Panel	C. Selection versus dispersal and drift.
+Figure_4	Figure4D_TopBins_RelativeImportance.pdf	Panel	D. Contributions of the displayed phylogenetic bins.
+Figure_4	Figure4ABC_iCAMP_process_summary.csv	Data	A–C. Treatment means and standard errors computed from archived iCAMP estimates for within-treatment pairs.
+Figure_4	Figure4A_HeS_pairs.csv	Data	A. Frequency of HeS above 20% within each treatment.
+Figure_4	Figure4C_state_space_summary.csv	Data	C. Process percentages and their individual standard errors before combining terms.
+Figure_4	Figure4C_deterministic_stochastic_state_summary.csv	Data	C. Combined percentages and standard errors computed from the pairwise sums.
+Figure_4	Figure4D_plotted_segments.csv	Data	D. Bins and log-transformed segment values after filtering.
+Figure_4	Figure4D_expansion.tsv	Data	D. Spearman correlations of bin expansion with the within-bin HoS fraction.
+Figure_4	Figure4D_process_shares.tsv	Data	D. Contributions of selected bins to HoS and HeS.
+Supplementary_Fig_S5	Supplementary_Fig_S5A.pdf	Panel	A(i–ii). Two alternative groupings of assembly processes.
+Supplementary_Fig_S5	Supplementary_Fig_S5B.pdf	Panel	B. Comparison at equal sample numbers.
+Supplementary_Fig_S5	Supplementary_Fig_S5C.pdf	Panel	C. Sensitivity to the size of the D0 source pool.
+Supplementary_Fig_S5	Supplementary_Fig_S5A_sources.csv	Data	A(i–ii). Coordinates and descriptive standard errors from archived pairwise iCAMP estimates.
+Supplementary_Fig_S5	Supplementary_Fig_S5B_summary.csv	Data	B. Medians and percentile limits for 100 archived subsets per sample number.
+Supplementary_Fig_S5	Supplementary_Fig_S5C_pool.tsv	Data	C. D0 medians and percentile limits for each of 12 pool sizes and two sampling rules.
+Supplementary_Fig_S5	Supplementary_Fig_S5C_diluted.tsv	Data	C. Diluted-treatment medians and percentile limits across all 2,400 archived runs.
+Supplementary_Fig_S5	Figure4C_deterministic_stochastic_state_summary.csv	Data	C. D0 reference point with all 2,347 detected OTUs.
+Supplementary_Fig_S6	Supplementary_Fig_S6.pdf	Panel	A–C. Coverage, Bray–Curtis ordination and six guild profiles.
+Supplementary_Fig_S6	FigS6_annotated_OTUs.tsv	Data	A. OTUs with at least one FAPROTAX assignment.
+Supplementary_Fig_S6	FigS6_coverage_per_sample.tsv	Data	A. Fraction of reads assigned to annotated OTUs in each sample.
+Supplementary_Fig_S6	FigS6_coverage_by_group.tsv	Data	A. Coverage by treatment, Kruskal–Wallis test and effect size.
+Supplementary_Fig_S6	FigS6_functional_abundance.tsv	Data	B–C. All mapped functions as percentages of all reads per sample.
+Supplementary_Fig_S6	FigS6_ordination.tsv	Data	B. Bray–Curtis PCoA scores and treatment labels for 148 samples.
+Supplementary_Fig_S6	FigS6_guilds_per_sample.tsv	Data	C. Six focal guilds as percentages of all reads in each sample.
+Supplementary_Fig_S6	FigS6_guild_medians_all_reads.tsv	Data	C. Treatment medians of the six focal guild percentages.
+Table_S13	PDiCAMP_processGroup.csv	Data	Sheet 1. Select the 2,122 within-treatment pairs from the archived iCAMP turnover export.
+Table_S13	Figure4ABC_iCAMP_process_summary.csv	Data	Sheet 2. Means and descriptive standard errors for five processes across six treatments.
+Table_S13	Figure4C_deterministic_stochastic_state_summary.csv	Data	Sheet 3. Combined process percentages with standard errors derived from within-pair sums.
+Table_S13	TableS13_sheet4_Pool_size_raw_values.tsv	Data	Sheet 4. Reformat 14,400 treatment records from 2,400 archived pool-reduction fits.
+Table_S13	TableS13_sheet5_Pool_size_summary.tsv	Data	Sheet 5. Recalculate 144 summaries by treatment, sampling rule and pool size.
+Table_S13	TableS13_sheet6_Pool_size_matched_contrasts.tsv	Data	Sheet 6. Recalculate 16 matched within-run contrasts.
+Table_S13	TableS13_effect_sizes.csv	Data	Sheet 7. Pooled-SD effect sizes for differences in HoS relative to D0.
+Table_S13	check_tables.tsv	Check	Sheets 1–7. Compare every data row against the workbook. The report also includes Table S14.
+Table_S14	TableS14_sheet2_full_bin_contributions.tsv	Data	Sheet 2. Rebuild 3,750 bin, treatment and process combinations from archived iCAMP fits and counts.
+Table_S14	TableS14_sheet3_bin_statistics_by_treatment.tsv	Data	Sheet 3. Calculate detected OTUs and associated bin statistics for the six treatments.
+Table_S14	TableS14_sheet4_bin_taxonomy.tsv	Data	Sheet 4. Join taxonomy and treatment-specific OTU counts for 125 bins.
+Table_S14	check_tables.tsv	Check	Sheets 2–4. Compare every data row against the workbook. Sheet 1 defines the columns. The report also includes Table S13.

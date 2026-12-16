@@ -1,0 +1,8 @@
+Table	Sheet	Output	Rows	Columns	Match
+S10	2	TableS10_Alpha.csv	148	6	TRUE
+S10	3	TableS10_Alpha_summary.csv	24	12	TRUE
+S10	4	TableS10_Global.csv	4	11	TRUE
+S10	5	TableS10_TukeyHSD.csv	60	9	TRUE
+S10	6	TableS10_Wilcoxon.csv	60	6	TRUE
+S10	7	TableS10_sheet6_Hill_numbers_per_sample.tsv	148	13	TRUE
+S10	8	TableS10_sheet7_Hill_numbers_tests.tsv	8	14	TRUE

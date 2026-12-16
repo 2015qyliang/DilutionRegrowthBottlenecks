@@ -1,0 +1,8 @@
+Code	Strategy	Weight	Draws_per_treatment	Total_subsets
+C1	Random select	Equal probability	100	500
+C2	Obs. prob.	D0 mean counts	100	500
+C3	Broken-stick	vegan::rad.null	100	500
+C4	Preemption	vegan::rad.preempt	100	500
+C5	Lognormal	vegan::rad.lognormal	100	500
+C6	Zipf	vegan::rad.zipf	100	500
+C7	Mandelbrot	vegan::rad.zipfbrot	100	500

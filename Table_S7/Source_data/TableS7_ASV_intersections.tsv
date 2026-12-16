@@ -1,0 +1,7 @@
+Sequence units	Reads	Total in D0	Total in D1	D1 / D0	Intersection: D1 only	Intersection: D0 only	Intersection: D0&D1 (inclusive)	Largest intersection	Intersection: all six treatments	Intersection: D1&D3&D5&D6&D7 only	Intersection: D3&D5&D6&D7 only
+OTUs (97%, manuscript table)	All reads	2347	3039	1.29484448231785	393	63	2212	D0&D1	204	128	105
+OTUs (97%, manuscript table)	Rarefied to 19,744 reads	2312	2857	1.23572664359862	439	152	2060	D0&D1	173	90	87
+ASVs, DADA2 (pseudo-pooled)	All reads	1205	1129	0.936929460580913	170	304	859	D0&D1	125	20	19
+ASVs, DADA2 (pseudo-pooled)	Rarefied to 19,744 reads	1197	1101	0.919799498746867	166	320	837	D0&D1	119	16	18
+ASVs, UNOISE (minimum size 2)	All reads	14068	6690	0.47554734148422	676	8873	4836	D0	275	384	972
+ASVs, UNOISE (minimum size 2)	Rarefied to 19,744 reads	13795	6173	0.447480971366437	748	9099	4348	D0	246	335	819

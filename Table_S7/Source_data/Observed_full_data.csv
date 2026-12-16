@@ -1,0 +1,19 @@
+Metric,Observed_value
+Total OTUs in D0,2347
+Total OTUs in D1,3039
+Total OTUs in D3,1270
+Total OTUs in D5,854
+Total OTUs in D6,1016
+Total OTUs in D7,931
+Intersection: D0 only,63
+Intersection: D1 only,393
+Intersection: D3 only,7
+Intersection: D5 only,2
+Intersection: D6 only,19
+Intersection: D7 only,24
+Intersection: D0&D1,1273
+Intersection: D0&D1&D3,268
+Intersection: D0&D1&D3&D5&D6&D7,204
+Intersection: D1&D3&D5&D6&D7,128
+Intersection: D3&D5&D6&D7,105
+Intersection: D6&D7,36

@@ -1,0 +1,17 @@
+/results/
+/inputs/
+/.R-library/
+.Rhistory
+.RData
+.Rproj.user/
+__pycache__/
+*.pyc
+Rplots.pdf
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.log
+~$*
+.DS_Store
+Thumbs.db

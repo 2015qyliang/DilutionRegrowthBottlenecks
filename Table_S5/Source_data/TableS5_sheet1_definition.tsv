@@ -1,0 +1,3 @@
+OTU_group	Definition	OTUs	Figure
+Abundant OTUs	D0-detected OTUs with D0 relative abundance >= 0.001	110	Fig. 2D
+Rare OTUs	D0-detected OTUs with D0 relative abundance < 0.001	2237	Fig. 2D

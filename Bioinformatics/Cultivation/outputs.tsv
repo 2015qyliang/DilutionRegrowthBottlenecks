@@ -1,0 +1,10 @@
+Target	File	Role	Content
+Supplementary_Fig_S9	S9A.pdf	Panel	A. Identified isolates per treatment.
+Supplementary_Fig_S9	S9A_isolate_counts.tsv	Data	A. Counts for six treatments.
+Supplementary_Fig_S9	S9C.pdf	Panel	C. Counts of the fifteen most frequently isolated families.
+Supplementary_Fig_S9	S9C.csv	Data	C. Six treatments by fifteen families, including zeros and highlighting.
+Table_S17	Isolate_records.tsv	Data	Sheet 1. Archived strain records and taxonomy. Storage details and Sanger sequences remain in the workbook.
+Table_S17	S17_node_selection.tsv	Check	Sheet 2. Eligibility and membership for all 283 candidate records.
+Table_S17	Node_mapping.tsv	Data	Sheet 2. Reconstruct all six fields for 209 node records.
+Table_S17	Similarity_rule_audit.tsv	Check	Sheet 2. Compare the archived assignments with an identity threshold of 85%.
+Table_S17	S9C.csv	Data	Sheet 3. Counts, totals and annotations for Fig. S9C.

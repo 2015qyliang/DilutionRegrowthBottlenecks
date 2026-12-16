@@ -1,0 +1,19 @@
+Analysis,No. replicates per treatment,Metric,Mean,SD,Median,2.5% quantile,97.5% quantile,Observed_value,Observed within 95% interval
+Equalized replicate number,14,Intersection: D0 only,79.983,4.53930791160022,80,71,88,63,False
+Equalized replicate number,14,Intersection: D0&D1,1441.866,25.0683159479145,1441,1395,1493,1273,False
+Equalized replicate number,14,Intersection: D0&D1&D3,262.662,15.5020666386798,264,229.975,289,268,True
+Equalized replicate number,14,Intersection: D0&D1&D3&D5&D6&D7,142.202,7.80077227254123,142,126,156,204,False
+Equalized replicate number,14,Intersection: D1 only,424.685,7.42623214853427,424,413,441,393,False
+Equalized replicate number,14,Intersection: D1&D3&D5&D6&D7,78.575,8.01614830411923,79,63,93,128,False
+Equalized replicate number,14,Intersection: D3 only,12.197,2.32197816152146,12,8,17,7,False
+Equalized replicate number,14,Intersection: D3&D5&D6&D7,55.553,7.90757363043309,56,37,69,105,False
+Equalized replicate number,14,Intersection: D5 only,9.238,2.78480001276772,9,4,15,2,False
+Equalized replicate number,14,Intersection: D6 only,26.572,5.23681584937262,27,17,37.025,19,True
+Equalized replicate number,14,Intersection: D6&D7,20.142,4.47211760085039,20,12,29,36,False
+Equalized replicate number,14,Intersection: D7 only,20.783,5.47575518945971,21,11,31,24,True
+Equalized replicate number,14,Total OTUs in D0,2347,0,2347,2347,2347,2347,True
+Equalized replicate number,14,Total OTUs in D1,3039,0,3039,3039,3039,3039,True
+Equalized replicate number,14,Total OTUs in D3,1145.25,27.1744355957939,1148.5,1083,1187.025,1270,False
+Equalized replicate number,14,Total OTUs in D5,773.48,19.1659837977322,774,732,805,854,False
+Equalized replicate number,14,Total OTUs in D6,771.385,28.850565507978,773,712,824,1016,False
+Equalized replicate number,14,Total OTUs in D7,584.324,44.8585701434555,583,496.975,671.075,931,False

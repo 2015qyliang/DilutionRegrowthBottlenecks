@@ -1,0 +1,42 @@
+{
+  "parameters": {
+    "min_detected_samples": 5,
+    "mean_relative": 0.0001,
+    "null_reps": 1000,
+    "iterations": 100,
+    "exclude_iterations": 10,
+    "exclusion_threshold": 0.1,
+    "q_cutoff": 0.05,
+    "stability_reps": 100,
+    "stable_fraction": 0.8,
+    "seed": 20261104,
+    "prevalence_levels": [
+      0.2,
+      0.3,
+      0.5,
+      0.7
+    ],
+    "rho_cutoffs": [
+      0.5,
+      0.6,
+      0.7,
+      0.8
+    ],
+    "common_n": [
+      8,
+      10,
+      12,
+      14
+    ]
+  },
+  "input_sha256": {
+    "D7": "0d534d3d51c81e18cccf00456e2d3786c085f9ca5bcda8af484a770a5954532e",
+    "D5": "402998ff1b977eb6a15e3bc286de36e919882d08fd490159cb901677c391c731",
+    "D3": "1ef36311ea1654fdd8ee975dda193380d078e51405b0ac0a7edae811901f51d4",
+    "D6": "2756589aba9805a7b6c255758a89099407a033b44e8fa9bb29ed616b742191aa",
+    "D0": "2e5c1362de284448de813028762b58e6d970199c8e04d72df40c0a932cc62296",
+    "D1": "0489c3c25d160c1d84596703c983bb26fe294f1f1d8b3c4b8e6e06aa7bb90248"
+  },
+  "first_started_utc": "2026-11-04T20:39:45.131486+00:00",
+  "script_version": "2.1.0"
+}

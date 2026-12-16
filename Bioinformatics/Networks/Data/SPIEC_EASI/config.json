@@ -1,0 +1,65 @@
+{
+  "input_pattern": "04-%s_otusDF.txt",
+  "groups": [
+    "D0",
+    "D1",
+    "D3",
+    "D5",
+    "D6",
+    "D7"
+  ],
+  "analysis": "all",
+  "thresh_grid": [
+    0.01,
+    0.025,
+    0.05
+  ],
+  "prevalence_grid": [
+    0.2,
+    0.3,
+    0.5,
+    0.7
+  ],
+  "common_n": [
+    8,
+    10,
+    12,
+    14
+  ],
+  "common_n_reps": 30,
+  "common_n_prevalence": 0.2,
+  "min_detected": 1,
+  "mean_relative": 0.0001,
+  "nlambda": 50,
+  "lambda_min_ratio": 0.01,
+  "rep_num": 100,
+  "subsample_ratio": 0.8,
+  "seed": 20261105,
+  "ncores": 10,
+  "save_full_model": true,
+  "resume": false,
+  "method": "mb",
+  "sym": "or",
+  "sel_criterion": "stars",
+  "fit_thresh": 0.05,
+  "input_md5": {
+    "D0": "044e424a13160bcedfaee199a570c5b2",
+    "D1": "f29a000247e39872732af96ddda80eb3",
+    "D3": "fa3b7b239fd00a71b9466bc11e6e7b36",
+    "D5": "1917bd727b6d669e3fc8ad36fe2ce7c4",
+    "D6": "3bec211def387f7bfbfc17e7d2794d76",
+    "D7": "69468e67d65e3ba6c345041fa0b551a9"
+  },
+  "versions": {
+    "SpiecEasi": "2.0.0",
+    "pulsar": "0.3.13",
+    "huge": "2.0.1",
+    "igraph": "2.3.3"
+  },
+  "pseudocount_and_transform": "spiec.easi internal: counts + 1, then sample-wise CLR",
+  "metrics_topology": "binary, undirected; all retained OTUs including isolates",
+  "metrics_distance": "unweighted hop count",
+  "community_algorithm": "Louvain on nonisolated nodes; unsigned, unweighted",
+  "community_resolution": 1,
+  "community_seed": 20261105
+}

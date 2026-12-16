@@ -1,0 +1,25 @@
+Dilution treatment	Occurrence bin	No. OTUs	No. over-dispersed OTUs	% over-dispersed OTUs	Median log10 variance-to-mean ratio
+D0	High occupancy	425	35	8.2352941	-0.1408155
+D0	Intermediate occupancy	821	89	10.840438	-0.10534318
+D0	Persistent	874	193	22.08238	-0.081308487
+D0	Transient	227	2	0.88105727	-0.072550667
+D1	High occupancy	481	154	32.016632	0.11839381
+D1	Intermediate occupancy	1334	179	13.418291	0.042403849
+D1	Persistent	403	265	65.756824	0.38759574
+D1	Transient	821	58	7.0645554	0
+D3	High occupancy	91	66	72.527473	0.34756875
+D3	Intermediate occupancy	364	115	31.593407	0.10914447
+D3	Persistent	90	82	91.111111	1.127108
+D3	Transient	725	83	11.448276	0
+D5	High occupancy	78	71	91.025641	0.76539114
+D5	Intermediate occupancy	268	161	60.074627	0.29720359
+D5	Persistent	33	33	100	1.7568612
+D5	Transient	475	115	24.210526	0
+D6	High occupancy	47	47	100	1.4143822
+D6	Intermediate occupancy	235	207	88.085106	0.71027549
+D6	Persistent	10	10	100	2.4799623
+D6	Transient	724	340	46.961326	0.097157404
+D7	High occupancy	21	21	100	2.1895638
+D7	Intermediate occupancy	95	93	97.894737	1.3151941
+D7	Persistent	3	3	100	3.8621867
+D7	Transient	812	449	55.295567	0.21284751

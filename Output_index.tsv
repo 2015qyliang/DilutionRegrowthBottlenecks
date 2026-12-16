@@ -1,0 +1,216 @@
+Target	Reference	Pipeline	Role	Checked_file	Pipeline_output	Content
+Figure_2	Figure_2.pdf	Founder_entry	Panel	Figure_2/Panels/Figure_2A.pdf	Figure_2A.pdf	A. D0 rank-abundance profile and five fitted models
+Figure_2	Figure_2.pdf	Founder_entry	Panel	Figure_2/Panels/Fig2C_panel.pdf	Fig2C_panel.pdf	C. Observed versus simulated founder-entry comparisons
+Figure_2	Figure_2.pdf	Founder_entry	Panel	Figure_2/Panels/Fig2D_i_ii.pdf	Fig2D_i_ii.pdf	D(i–ii). Retention and occupancy by D0-defined OTU class
+Figure_2	Figure_2.pdf	Founder_entry	Panel	Figure_2/Panels/Fig2Diii_share_D0abundant.pdf	Fig2Diii_share_D0abundant.pdf	D(iii). Read shares of the abundant D0 OTUs
+Figure_2	Figure_2.pdf	Founder_entry	Panel	Figure_2/Panels/Figure2E_UpSet_main_with_inset.pdf	Figure2E_UpSet_main_with_inset.pdf	E. Intersections across the six treatments
+Figure_2	Figure_2.pdf	Founder_entry	Data	Figure_2/Source_data/RankAbundanceFit_D0pool.txt	RankAbundanceFit_D0pool.txt	A. Integer mean read counts and fitted counts by OTU
+Figure_2	Figure_2.pdf	Founder_entry	Data	Figure_2/Source_data/TableS3_scenarios.tsv	TableS3_scenarios.tsv	B. Scenario codes and weighting rules for the hand-drawn schematic
+Figure_2	Figure_2.pdf	Founder_entry	Data	Figure_2/Source_data/TableS3_sampling_stages.tsv	TableS3_sampling_stages.tsv	B. Sequential sampling fractions and seed offsets
+Figure_2	Figure_2.pdf	Founder_entry	Data	Figure_2/Source_data/Fig2C_values.tsv	Fig2C_values.tsv	C. Seven scenarios per treatment from the S4 statistics
+Figure_2	Figure_2.pdf	Founder_entry	Data	Figure_2/Source_data/Fig2D_retention_summary.csv	Fig2D_retention_summary.csv	D(i). Retention and mean occupancy
+Figure_2	Figure_2.pdf	Founder_entry	Data	Figure_2/Source_data/Fig2D_occupancy_class_summary.csv	Fig2D_occupancy_class_summary.csv	D(ii). Occupancy class frequencies
+Figure_2	Figure_2.pdf	Founder_entry	Data	Figure_2/Source_data/Fig2Diii_share_summary.tsv	Fig2Diii_share_summary.tsv	D(iii). Per-treatment mean shares, intervals and tests
+Figure_2	Figure_2.pdf	Founder_entry	Data	Figure_2/Source_data/Neutral_share_test_by_treatment.tsv	Neutral_share_test_by_treatment.tsv	D(iii). D0 reference shares and bottle-level statistical comparisons
+Figure_2	Figure_2.pdf	Founder_entry	Data	Figure_2/Source_data/Figure2E_set_sizes.csv	Figure2E_set_sizes.csv	E. Treatment-level richness
+Figure_2	Figure_2.pdf	Founder_entry	Data	Figure_2/Source_data/Figure2E_main_plot_intersections.csv	Figure2E_main_plot_intersections.csv	E. Displayed intersections and plot IDs
+Figure_2	Figure_2.pdf	Founder_entry	Data	Figure_2/Source_data/Figure2E_all_intersections.csv	Figure2E_all_intersections.csv	E. All intersection sizes and OTU lists in plotting order
+Figure_3	Figure_3.pdf	Diversity	Panel	Figure_3/Panels/Fig3A_panel.pdf	Fig3A_panel.pdf	A. OTU occurrence and variance-to-mean ratio.
+Figure_3	Figure_3.pdf	Diversity	Panel	Figure_3/Panels/MacLaw-gamma_taylor_logn.pdf	MacLaw-gamma_taylor_logn.pdf	B(i–iii). Gamma fits, Taylor’s law and lognormal fits.
+Figure_3	Figure_3.pdf	Diversity	Panel	Figure_3/Panels/AlphaPlot.pdf	AlphaPlot.pdf	C. Observed richness, Simpson, Shannon and Faith’s phylogenetic diversity.
+Figure_3	Figure_3.pdf	Diversity	Panel	Figure_3/Panels/Figure3D_NMDS.pdf	Figure3D_NMDS.pdf	D. NMDS based on binary Jaccard dissimilarity.
+Figure_3	Figure_3.pdf	Diversity	Panel	Figure_3/Panels/Figure3E-betapart.pdf	Figure3E-betapart.pdf	E. Binary Jaccard partition into turnover and nestedness.
+Figure_3	Figure_3.pdf	Diversity	Data	Figure_3/Source_data/TableS8_sheet2_otu_level.tsv	TableS8_sheet2_otu_level.tsv	A. Occurrence counts, variance-to-mean ratios and statistical classifications.
+Figure_3	Figure_3.pdf	Diversity	Data	Figure_3/Source_data/MacLawDataestimate.Rdata	MacLawDataestimate.Rdata	B. Recomputed model estimates and plotting objects.
+Figure_3	Figure_3.pdf	Diversity	Data	Figure_3/Source_data/TableS9_Macro.csv	TableS9_Macro.csv	B. Fitted parameters by treatment.
+Figure_3	Figure_3.pdf	Diversity	Data	Figure_3/Source_data/TableS10_Alpha.csv	TableS10_Alpha.csv	C. Four diversity measures per sample.
+Figure_3	Figure_3.pdf	Diversity	Data	Figure_3/Source_data/Figure3D_NMDS_scores.csv	Figure3D_NMDS_scores.csv	D. NMDS coordinates.
+Figure_3	Figure_3.pdf	Diversity	Data	Figure_3/Source_data/Figure3D_NMDS_summary.csv	Figure3D_NMDS_summary.csv	D. NMDS stress and model summary.
+Figure_3	Figure_3.pdf	Diversity	Data	Figure_3/Source_data/Figure3E-betaPart.rds	Figure3E-betaPart.rds	E. Pairwise distance matrices for the three components.
+Figure_3	Figure_3.pdf	Diversity	Data	Figure_3/Source_data/Figure3E_Adonis.csv	Figure3E_Adonis.csv	E. PERMANOVA for each distance matrix.
+Figure_4	Figure_4.pdf	Assembly	Panel	Figure_4/Panels/Figure4A.pdf	Figure4A.pdf	A. Relative contributions of five assembly processes.
+Figure_4	Figure_4.pdf	Assembly	Panel	Figure_4/Panels/Figure4B.pdf	Figure4B.pdf	B. HoS, DR and DL means with descriptive standard errors.
+Figure_4	Figure_4.pdf	Assembly	Panel	Figure_4/Panels/Figure4C.pdf	Figure4C.pdf	C. Selection versus dispersal and drift.
+Figure_4	Figure_4.pdf	Assembly	Panel	Figure_4/Panels/Figure4D_TopBins_RelativeImportance.pdf	Figure4D_TopBins_RelativeImportance.pdf	D. Contributions of the displayed phylogenetic bins.
+Figure_4	Figure_4.pdf	Assembly	Data	Figure_4/Source_data/Figure4ABC_iCAMP_process_summary.csv	Figure4ABC_iCAMP_process_summary.csv	A–C. Treatment means and standard errors computed from archived iCAMP estimates for within-treatment pairs.
+Figure_4	Figure_4.pdf	Assembly	Data	Figure_4/Source_data/Figure4A_HeS_pairs.csv	Figure4A_HeS_pairs.csv	A. Frequency of HeS above 20% within each treatment.
+Figure_4	Figure_4.pdf	Assembly	Data	Figure_4/Source_data/Figure4C_state_space_summary.csv	Figure4C_state_space_summary.csv	C. Process percentages and their individual standard errors before combining terms.
+Figure_4	Figure_4.pdf	Assembly	Data	Figure_4/Source_data/Figure4C_deterministic_stochastic_state_summary.csv	Figure4C_deterministic_stochastic_state_summary.csv	C. Combined percentages and standard errors computed from the pairwise sums.
+Figure_4	Figure_4.pdf	Assembly	Data	Figure_4/Source_data/Figure4D_plotted_segments.csv	Figure4D_plotted_segments.csv	D. Bins and log-transformed segment values after filtering.
+Figure_4	Figure_4.pdf	Assembly	Data	Figure_4/Source_data/Figure4D_expansion.tsv	Figure4D_expansion.tsv	D. Spearman correlations of bin expansion with the within-bin HoS fraction.
+Figure_4	Figure_4.pdf	Assembly	Data	Figure_4/Source_data/Figure4D_process_shares.tsv	Figure4D_process_shares.tsv	D. Contributions of selected bins to HoS and HeS.
+Supplementary_Fig_S1	Supplementary_Fig_S1.pdf	Founder_entry	Panel	Supplementary_Fig_S1/Panels/FigS1A_panel.pdf	FigS1A_panel.pdf	A. Binary Jaccard ordinations using the alternative pool
+Supplementary_Fig_S1	Supplementary_Fig_S1.pdf	Founder_entry	Panel	Supplementary_Fig_S1/Panels/FigS1B.pdf	FigS1B.pdf	B. OTU fate by treatment under replicate subsampling
+Supplementary_Fig_S1	Supplementary_Fig_S1.pdf	Founder_entry	Panel	Supplementary_Fig_S1/Panels/FigS1C.pdf	FigS1C.pdf	C. Class contrasts under replicate subsampling
+Supplementary_Fig_S1	Supplementary_Fig_S1.pdf	Founder_entry	Panel	Supplementary_Fig_S1/Panels/FigS1D.pdf	FigS1D.pdf	D. Intersection and occupancy sensitivity
+Supplementary_Fig_S1	Supplementary_Fig_S1.pdf	Founder_entry	Data	Supplementary_Fig_S1/Source_data/FigS1A_coordinates.csv	FigS1A_coordinates.csv	A. Observed and simulated coordinates from the saved memberships
+Supplementary_Fig_S1	Supplementary_Fig_S1.pdf	Founder_entry	Data	Supplementary_Fig_S1/Source_data/Summary_framework_by_treatment.csv	Summary_framework_by_treatment.csv	B. Treatment summaries from archived draws or --resample
+Supplementary_Fig_S1	Supplementary_Fig_S1.pdf	Founder_entry	Data	Supplementary_Fig_S1/Source_data/Summary_framework_contrast.csv	Summary_framework_contrast.csv	C. Class contrasts from archived draws or --resample
+Supplementary_Fig_S1	Supplementary_Fig_S1.pdf	Founder_entry	Data	Supplementary_Fig_S1/Source_data/Equalized_replicate_summary.csv	Equalized_replicate_summary.csv	D. Separate n = 14 series from archived draws or --resample
+Supplementary_Fig_S1	Supplementary_Fig_S1.pdf	Founder_entry	Data	Supplementary_Fig_S1/Source_data/Occupancy_threshold_summary.csv	Occupancy_threshold_summary.csv	D. Original panel summary or --resample
+Supplementary_Fig_S2	Supplementary_Fig_S2.pdf	Diversity	Panel	Supplementary_Fig_S2/Panels/Supplementary_Fig_S2.pdf	Supplementary_Fig_S2.pdf	Common-sample-size sensitivity of dispersion and occupancy across all six treatments.
+Supplementary_Fig_S2	Supplementary_Fig_S2.pdf	Diversity	Data	Supplementary_Fig_S2/Source_data/FigS2_commonN_summary_quantiles.csv	FigS2_commonN_summary_quantiles.csv	Six dispersion and occupancy metrics summarized from 24,000 treatment-by-iteration records.
+Supplementary_Fig_S3	Supplementary_Fig_S3.pdf	Diversity	Panel	Supplementary_Fig_S3/Panels/Sup_Fig_S3_MacroRobustness.pdf	Sup_Fig_S3_MacroRobustness.pdf	A. Stability of macroecological parameters across 1,000 subsamples.
+Supplementary_Fig_S3	Supplementary_Fig_S3.pdf	Diversity	Panel	Supplementary_Fig_S3/Panels/Sup_Fig_S3_B_NMDS_BrayCurtis.pdf	Sup_Fig_S3_B_NMDS_BrayCurtis.pdf	B. Bray–Curtis NMDS.
+Supplementary_Fig_S3	Supplementary_Fig_S3.pdf	Diversity	Panel	Supplementary_Fig_S3/Panels/Sup_Fig_S3_C_PCoA_CLR_Aitchison.pdf	Sup_Fig_S3_C_PCoA_CLR_Aitchison.pdf	C. Principal coordinates based on Aitchison distance.
+Supplementary_Fig_S3	Supplementary_Fig_S3.pdf	Diversity	Panel	Supplementary_Fig_S3/Panels/Sup_Fig_S3-zeta.pdf	Zeta/Sup_Fig_S3-zeta.pdf	D–F. Full-sample zeta diversity decay, ratios and model comparison.
+Supplementary_Fig_S3	Supplementary_Fig_S3.pdf	Diversity	Panel	Supplementary_Fig_S3/Panels/FigS_Zeta_commonN_primary_n14.pdf	Zeta/FigS_Zeta_commonN_primary_n14.pdf	G. Zeta diversity, ratios and model AIC at n = 14.
+Supplementary_Fig_S3	Supplementary_Fig_S3.pdf	Diversity	Data	Supplementary_Fig_S3/Source_data/Sup_Fig_S3_MacroRobustness.csv	Sup_Fig_S3_MacroRobustness.csv	A. Recalculated full-sample and subsampling estimates and quantiles.
+Supplementary_Fig_S3	Supplementary_Fig_S3.pdf	Diversity	Data	Supplementary_Fig_S3/Source_data/Sup_Fig_S3_Macro_iterations.csv	Sup_Fig_S3_Macro_iterations.csv	A. Per-treatment fitted parameters for 1,000 equal-size subsamples.
+Supplementary_Fig_S3	Supplementary_Fig_S3.pdf	Diversity	Data	Supplementary_Fig_S3/Source_data/FigS3B_BrayCurtis_scores.csv	FigS3B_BrayCurtis_scores.csv	B. Bray–Curtis coordinates by sample.
+Supplementary_Fig_S3	Supplementary_Fig_S3.pdf	Diversity	Data	Supplementary_Fig_S3/Source_data/FigS3C_Aitchison_scores.csv	FigS3C_Aitchison_scores.csv	C. Aitchison coordinates by sample.
+Supplementary_Fig_S3	Supplementary_Fig_S3.pdf	Diversity	Data	Supplementary_Fig_S3/Source_data/Sup_Fig_S3_OrdinationInfo.csv	Sup_Fig_S3_OrdinationInfo.csv	B–C. Ordination diagnostics and zero handling.
+Supplementary_Fig_S3	Supplementary_Fig_S3.pdf	Diversity	Data	Supplementary_Fig_S3/Source_data/Zeta_full_sample.csv	Zeta/Zeta_full_sample.csv	D–F. Archived full-sample curves and AIC by default. Optional refits use --zeta.
+Supplementary_Fig_S3	Supplementary_Fig_S3.pdf	Diversity	Data	Supplementary_Fig_S3/Source_data/Zeta_commonN_curve_summary.csv	Zeta/Zeta_commonN_curve_summary.csv	G. Decay and retention-ratio summaries at n = 8, 10, 12 and 14.
+Supplementary_Fig_S3	Supplementary_Fig_S3.pdf	Diversity	Data	Supplementary_Fig_S3/Source_data/Zeta_commonN_AIC_summary.csv	Zeta/Zeta_commonN_AIC_summary.csv	G. AIC distributions by model and treatment.
+Supplementary_Fig_S4	Supplementary_Fig_S4.pdf	Diversity	Panel	Supplementary_Fig_S4/Panels/Supplementary_Fig_S4.pdf	Supplementary_Fig_S4.pdf	Hill numbers at fixed depth and equal coverage.
+Supplementary_Fig_S4	Supplementary_Fig_S4.pdf	Diversity	Data	Supplementary_Fig_S4/Source_data/fig_data_per_sample.tsv	fig_data_per_sample.tsv	Plot values by sample for each standardization and Hill order.
+Supplementary_Fig_S4	Supplementary_Fig_S4.pdf	Diversity	Data	Supplementary_Fig_S4/Source_data/01_sample_coverage.tsv	Hill/01_sample_coverage.tsv	Estimated sample coverage of each bottle.
+Supplementary_Fig_S4	Supplementary_Fig_S4.pdf	Diversity	Data	Supplementary_Fig_S4/Source_data/05_reads_for_target_coverage.tsv	Hill/05_reads_for_target_coverage.tsv	Reads required for interpolation to 97.7% coverage.
+Supplementary_Fig_S5	Supplementary_Fig_S5.pdf	Assembly	Panel	Supplementary_Fig_S5/Panels/Supplementary_Fig_S5A.pdf	Supplementary_Fig_S5A.pdf	A(i–ii). Two alternative groupings of assembly processes.
+Supplementary_Fig_S5	Supplementary_Fig_S5.pdf	Assembly	Panel	Supplementary_Fig_S5/Panels/Supplementary_Fig_S5B.pdf	Supplementary_Fig_S5B.pdf	B. Comparison at equal sample numbers.
+Supplementary_Fig_S5	Supplementary_Fig_S5.pdf	Assembly	Panel	Supplementary_Fig_S5/Panels/Supplementary_Fig_S5C.pdf	Supplementary_Fig_S5C.pdf	C. Sensitivity to the size of the D0 source pool.
+Supplementary_Fig_S5	Supplementary_Fig_S5.pdf	Assembly	Data	Supplementary_Fig_S5/Source_data/Supplementary_Fig_S5A_sources.csv	Supplementary_Fig_S5A_sources.csv	A(i–ii). Coordinates and descriptive standard errors from archived pairwise iCAMP estimates.
+Supplementary_Fig_S5	Supplementary_Fig_S5.pdf	Assembly	Data	Supplementary_Fig_S5/Source_data/Supplementary_Fig_S5B_summary.csv	Supplementary_Fig_S5B_summary.csv	B. Medians and percentile limits for 100 archived subsets per sample number.
+Supplementary_Fig_S5	Supplementary_Fig_S5.pdf	Assembly	Data	Supplementary_Fig_S5/Source_data/Supplementary_Fig_S5C_pool.tsv	Supplementary_Fig_S5C_pool.tsv	C. D0 medians and percentile limits for each of 12 pool sizes and two sampling rules.
+Supplementary_Fig_S5	Supplementary_Fig_S5.pdf	Assembly	Data	Supplementary_Fig_S5/Source_data/Supplementary_Fig_S5C_diluted.tsv	Supplementary_Fig_S5C_diluted.tsv	C. Diluted-treatment medians and percentile limits across all 2,400 archived runs.
+Supplementary_Fig_S5	Supplementary_Fig_S5.pdf	Assembly	Data	Supplementary_Fig_S5/Source_data/Figure4C_deterministic_stochastic_state_summary.csv	Figure4C_deterministic_stochastic_state_summary.csv	C. D0 reference point with all 2,347 detected OTUs.
+Supplementary_Fig_S6	Supplementary_Fig_S6.pdf	Assembly	Panel	Supplementary_Fig_S6/Panels/Supplementary_Fig_S6.pdf	Supplementary_Fig_S6.pdf	A–C. Coverage, Bray–Curtis ordination and six guild profiles.
+Supplementary_Fig_S6	Supplementary_Fig_S6.pdf	Assembly	Data	Supplementary_Fig_S6/Source_data/FigS6_annotated_OTUs.tsv	FigS6_annotated_OTUs.tsv	A. OTUs with at least one FAPROTAX assignment.
+Supplementary_Fig_S6	Supplementary_Fig_S6.pdf	Assembly	Data	Supplementary_Fig_S6/Source_data/FigS6_coverage_per_sample.tsv	FigS6_coverage_per_sample.tsv	A. Fraction of reads assigned to annotated OTUs in each sample.
+Supplementary_Fig_S6	Supplementary_Fig_S6.pdf	Assembly	Data	Supplementary_Fig_S6/Source_data/FigS6_coverage_by_group.tsv	FigS6_coverage_by_group.tsv	A. Coverage by treatment, Kruskal–Wallis test and effect size.
+Supplementary_Fig_S6	Supplementary_Fig_S6.pdf	Assembly	Data	Supplementary_Fig_S6/Source_data/FigS6_functional_abundance.tsv	FigS6_functional_abundance.tsv	B–C. All mapped functions as percentages of all reads per sample.
+Supplementary_Fig_S6	Supplementary_Fig_S6.pdf	Assembly	Data	Supplementary_Fig_S6/Source_data/FigS6_ordination.tsv	FigS6_ordination.tsv	B. Bray–Curtis PCoA scores and treatment labels for 148 samples.
+Supplementary_Fig_S6	Supplementary_Fig_S6.pdf	Assembly	Data	Supplementary_Fig_S6/Source_data/FigS6_guilds_per_sample.tsv	FigS6_guilds_per_sample.tsv	C. Six focal guilds as percentages of all reads in each sample.
+Supplementary_Fig_S6	Supplementary_Fig_S6.pdf	Assembly	Data	Supplementary_Fig_S6/Source_data/FigS6_guild_medians_all_reads.tsv	FigS6_guild_medians_all_reads.tsv	C. Treatment medians of the six focal guild percentages.
+Supplementary_Fig_S7	Supplementary_Fig_S7.pdf	Networks	Panel	Supplementary_Fig_S7/Panels/S7A_networks.pdf	S7A_networks.pdf	A. Full networks, module colours and network metrics.
+Supplementary_Fig_S7	Supplementary_Fig_S7.pdf	Networks	Data	Supplementary_Fig_S7/Source_data/S7A_nodes.tsv	S7A_nodes.tsv	A. Coordinates, node IDs, module IDs and colours.
+Supplementary_Fig_S7	Supplementary_Fig_S7.pdf	Networks	Data	Supplementary_Fig_S7/Source_data/Network_topology.tsv	Network_topology.tsv	A. Node numbers, links and modularity.
+Supplementary_Fig_S7	Supplementary_Fig_S7.pdf	Networks	Check	Supplementary_Fig_S7/Source_data/Degree_audit.tsv	Degree_audit.tsv	A. Compare node attributes with degrees computed from edges.
+Supplementary_Fig_S8	Supplementary_Fig_S8.pdf	Networks	Panel	Supplementary_Fig_S8/Panels/Supplementary_Fig_S8.pdf	figures/Supplementary_Fig_S8.pdf	A–B. Detected OTUs and OTUs in at least eight samples.
+Supplementary_Fig_S8	Supplementary_Fig_S8.pdf	Networks	Data	Supplementary_Fig_S8/Source_data/S8_accumulation_intervals.tsv	S8_accumulation_intervals.tsv	A–B. Expectations and intervals at each sample number.
+Supplementary_Fig_S8	Supplementary_Fig_S8.pdf	Networks	Data	Supplementary_Fig_S8/Source_data/R2M3_endpoint_summary.tsv	R2M3_endpoint_summary.tsv	Final increments and eligibility by treatment.
+Supplementary_Fig_S8	Supplementary_Fig_S8.pdf	Networks	Data	Supplementary_Fig_S8/Source_data/S8_last_sample_eligibility.tsv	S8_last_sample_eligibility.tsv	B. Expected gain in OTUs meeting the eight-sample criterion when the last bottle is added.
+Supplementary_Fig_S8	Supplementary_Fig_S8.pdf	Networks	Check	Supplementary_Fig_S8/Source_data/R2M3_MENA_majority_check.tsv	R2M3_MENA_majority_check.tsv	Verify membership at the eight-sample criterion.
+Supplementary_Fig_S9	Supplementary_Fig_S9.pdf	Cultivation	Panel	Supplementary_Fig_S9/Panels/S9A.pdf	S9A.pdf	A. Identified isolates per treatment.
+Supplementary_Fig_S9	Supplementary_Fig_S9.pdf	Cultivation	Panel	Supplementary_Fig_S9/Panels/S9C.pdf	S9C.pdf	C. Counts of the fifteen most frequently isolated families.
+Supplementary_Fig_S9	Supplementary_Fig_S9.pdf	Cultivation	Data	Supplementary_Fig_S9/Source_data/S9A_isolate_counts.tsv	S9A_isolate_counts.tsv	A. Counts for six treatments.
+Supplementary_Fig_S9	Supplementary_Fig_S9.pdf	Cultivation	Data	Supplementary_Fig_S9/Source_data/S9C.csv	S9C.csv	C. Six treatments by fifteen families, including zeros and highlighting.
+Supplementary_Fig_S10	Supplementary_Fig_S10.pdf	Networks	Panel	Supplementary_Fig_S10/Panels/S10A_topology.pdf	S10A_topology.pdf	A. Nodes, links, mean degree, clustering and modularity.
+Supplementary_Fig_S10	Supplementary_Fig_S10.pdf	Networks	Panel	Supplementary_Fig_S10/Panels/S10C-Simulation.pdf	Stability/S10C-Simulation.pdf	C(i). Robustness under random and targeted removal.
+Supplementary_Fig_S10	Supplementary_Fig_S10.pdf	Networks	Panel	Supplementary_Fig_S10/Panels/S10C-Vulnerability.pdf	Stability/S10C-Vulnerability.pdf	C(ii). Network vulnerability.
+Supplementary_Fig_S10	Supplementary_Fig_S10.pdf	Networks	Panel	Supplementary_Fig_S10/Panels/S10C-PersistenceNodes.pdf	Stability/S10C-PersistenceNodes.pdf	C(iii). Node persistence.
+Supplementary_Fig_S10	Supplementary_Fig_S10.pdf	Networks	Panel	Supplementary_Fig_S10/Panels/S10D-largeFamily.pdf	Stability/S10D-largeFamily.pdf	D. Network-associated families across treatments.
+Supplementary_Fig_S10	Supplementary_Fig_S10.pdf	Networks	Data	Supplementary_Fig_S10/Source_data/Network_topology.tsv	Network_topology.tsv	A. Empirical metrics from the six networks.
+Supplementary_Fig_S10	Supplementary_Fig_S10.pdf	Networks	Data	Supplementary_Fig_S10/Source_data/S10C-simuRandomDelt.txt	Stability/S10C-simuRandomDelt.txt	C(i). Historical random removal at 50%, unweighted, no cascade.
+Supplementary_Fig_S10	Supplementary_Fig_S10.pdf	Networks	Data	Supplementary_Fig_S10/Source_data/S10C-simuTargetDelt.txt	Stability/S10C-simuTargetDelt.txt	C(i). Targeted removal of five hubs where available.
+Supplementary_Fig_S10	Supplementary_Fig_S10.pdf	Networks	Data	Supplementary_Fig_S10/Source_data/S10C-EffiVulnDF.txt	Stability/S10C-EffiVulnDF.txt	C(ii). Global efficiency and maximum relative drop after node removal.
+Supplementary_Fig_S10	Supplementary_Fig_S10.pdf	Networks	Data	Supplementary_Fig_S10/Source_data/S10C-Persistence.txt	Stability/S10C-Persistence.txt	C(iii). Original persistence ratios for D1 to D7.
+Supplementary_Fig_S10	Supplementary_Fig_S10.pdf	Networks	Data	Supplementary_Fig_S10/Source_data/S10D_families.tsv	Stability/S10D_families.tsv	D. Selected counts for the ten named families shown.
+Supplementary_Fig_S10	Supplementary_Fig_S10.pdf	Networks	Check	Supplementary_Fig_S10/Source_data/S10C_5pct_comparison.tsv	Stability/S10C_5pct_comparison.tsv	C(i). The 5% rows in the archived simulations for comparison with the written method.
+Table_S1	Table_S1.xlsx	Study_design	Data	Table_S1/Source_data/Study_design.tsv	Study_design.tsv	Check treatment sizes and strain counts. Cultivation sample numbers are supplied by Table S1.
+Table_S2	Table_S2.xlsx	Founder_entry	Data	Table_S2/Source_data/TableS2_model_comparison.tsv	TableS2_model_comparison.tsv	Sheet 1. Five D0 fits with parameters and model criteria at reported precision
+Table_S2	Table_S2.xlsx	Founder_entry	Data	Table_S2/Source_data/TableS2_D0pool.tsv	TableS2_D0pool.tsv	Sheet 1. Unrounded fits and the additional 3,483-OTU comparison
+Table_S2	Table_S2.xlsx	Founder_entry	Check	Table_S2/Source_data/Founder_entry_checks.tsv	Founder_entry_checks.tsv	Data-block comparisons for Tables S2 through S8 from the founder-entry pipeline.
+Table_S3	Table_S3.xlsx	Founder_entry	Data	Table_S3/Source_data/TableS3_scenarios.tsv	TableS3_scenarios.tsv	Sheet 1. Seven scenarios, weighting rules and simulation counts
+Table_S3	Table_S3.xlsx	Founder_entry	Data	Table_S3/Source_data/TableS3_sampling_stages.tsv	TableS3_sampling_stages.tsv	Sheet 1. Five sampling stages and sample fractions
+Table_S3	Table_S3.xlsx	Founder_entry	Data	Table_S3/Source_data/TableS3_draw_counts.tsv	TableS3_draw_counts.tsv	Sheet 1. Membership matrix dimensions for both source pools
+Table_S3	Table_S3.xlsx	Founder_entry	Check	Table_S3/Source_data/Founder_entry_checks.tsv	Founder_entry_checks.tsv	Data-block comparisons for Tables S2 through S8 from the founder-entry pipeline.
+Table_S4	Table_S4.xlsx	Founder_entry	Data	Table_S4/Source_data/TableS4_sheet1_D0pool.tsv	TableS4_sheet1_D0pool.tsv	Sheet 1. D0-pool comparisons from the archive or --statistics
+Table_S4	Table_S4.xlsx	Founder_entry	Data	Table_S4/Source_data/TableS4_sheet2_centroid_distance.tsv	TableS4_sheet2_centroid_distance.tsv	Sheet 2. D0-pool centroid distances and bootstrap results from the archive or --statistics
+Table_S4	Table_S4.xlsx	Founder_entry	Data	Table_S4/Source_data/TableS4_sheet3_ranking_summary.tsv	TableS4_sheet3_ranking_summary.tsv	Sheet 3. Rankings for both pools from the archive or --statistics
+Table_S4	Table_S4.xlsx	Founder_entry	Data	Table_S4/Source_data/TableS4_sheet4_alternative_pool.tsv	TableS4_sheet4_alternative_pool.tsv	Sheet 4. Alternative-pool centroid comparisons from the archive or --statistics
+Table_S4	Table_S4.xlsx	Founder_entry	Check	Table_S4/Source_data/Founder_entry_checks.tsv	Founder_entry_checks.tsv	Data-block comparisons for Tables S2 through S8 from the founder-entry pipeline.
+Table_S5	Table_S5.xlsx	Founder_entry	Data	Table_S5/Source_data/TableS5_sheet1_definition.tsv	TableS5_sheet1_definition.tsv	Sheet 1. D0 class definitions and OTU counts
+Table_S5	Table_S5.xlsx	Founder_entry	Data	Table_S5/Source_data/TableS5_sheet2_occupancy.tsv	TableS5_sheet2_occupancy.tsv	Sheet 2. Occupancy class boundaries
+Table_S5	Table_S5.xlsx	Founder_entry	Data	Table_S5/Source_data/TableS5_sheet3_fate.tsv	TableS5_sheet3_fate.tsv	Sheet 3. Fate, occupancy and relative abundance of D0 OTUs by treatment
+Table_S5	Table_S5.xlsx	Founder_entry	Data	Table_S5/Source_data/TableS5_sheet4_Effective_founder_number.tsv	TableS5_sheet4_Effective_founder_number.tsv	Sheet 4. Effective founder number with bootstrap intervals
+Table_S5	Table_S5.xlsx	Founder_entry	Data	Table_S5/Source_data/TableS5_sheet5_ASV_fate.tsv	TableS5_sheet5_ASV_fate.tsv	Sheet 5. Retention and fate across feature definitions and read depths
+Table_S5	Table_S5.xlsx	Founder_entry	Data	Table_S5/Source_data/TableS5_sheet6_ASV_read_shares.tsv	TableS5_sheet6_ASV_read_shares.tsv	Sheet 6. Read-share sensitivity across feature definitions and read depths
+Table_S5	Table_S5.xlsx	Founder_entry	Data	Table_S5/Source_data/TableS5_sheet7_OTU_ASV_correspondence.tsv	TableS5_sheet7_OTU_ASV_correspondence.tsv	Sheet 7. Correspondence with the two ASV sets using archived matches or --align
+Table_S5	Table_S5.xlsx	Founder_entry	Check	Table_S5/Source_data/Founder_entry_checks.tsv	Founder_entry_checks.tsv	Data-block comparisons for Tables S2 through S8 from the founder-entry pipeline.
+Table_S6	Table_S6.xlsx	Founder_entry	Data	Table_S6/Source_data/TableS6_sheet1_intersections.tsv	TableS6_sheet1_intersections.tsv	Sheet 1. All 60 non-empty treatment combinations in workbook order
+Table_S6	Table_S6.xlsx	Founder_entry	Data	Table_S6/Source_data/TableS6_sheet2_memberships.tsv	TableS6_sheet2_memberships.tsv	Sheet 2. Per-OTU treatment indicators, intersection IDs and membership types
+Table_S6	Table_S6.xlsx	Founder_entry	Data	Table_S6/Source_data/TableS6_sheet3_taxonomy.tsv	TableS6_sheet3_taxonomy.tsv	Sheet 3. Archived taxonomic assignments for all 3,483 OTUs
+Table_S6	Table_S6.xlsx	Founder_entry	Check	Table_S6/Source_data/Founder_entry_checks.tsv	Founder_entry_checks.tsv	Data-block comparisons for Tables S2 through S8 from the founder-entry pipeline.
+Table_S7	Table_S7.xlsx	Founder_entry	Data	Table_S7/Source_data/Sample_numbers.csv	Intersections/Sample_numbers.csv	Sheet 2. Sample counts by treatment
+Table_S7	Table_S7.xlsx	Founder_entry	Data	Table_S7/Source_data/Analysis_parameters.csv	Intersections/Analysis_parameters.csv	Sheet 3. Replicate grid, treatment order, detection rule and seed
+Table_S7	Table_S7.xlsx	Founder_entry	Data	Table_S7/Source_data/Observed_full_data.csv	Intersections/Observed_full_data.csv	Sheet 4. Observed OTU richness and intersections
+Table_S7	Table_S7.xlsx	Founder_entry	Data	Table_S7/Source_data/Equalized_summary_all_n.csv	Intersections/Equalized_summary_all_n.csv	Sheet 5. Distributions at four common sample sizes
+Table_S7	Table_S7.xlsx	Founder_entry	Data	Table_S7/Source_data/Trend_vs_n14.csv	Intersections/Trend_vs_n14.csv	Sheet 6. Common sample sizes compared with 14 replicates
+Table_S7	Table_S7.xlsx	Founder_entry	Data	Table_S7/Source_data/Framework_by_iteration.csv	Intersections/Framework_by_iteration.csv	Sheet 7. Richness rank and presence checks for 4,000 draws
+Table_S7	Table_S7.xlsx	Founder_entry	Data	Table_S7/Source_data/Framework_summary.csv	Intersections/Framework_summary.csv	Sheet 8. Summary of the repeated draws
+Table_S7	Table_S7.xlsx	Founder_entry	Data	Table_S7/Source_data/Occupancy_threshold_summary.csv	Intersections/Occupancy_threshold_summary.csv	Sheet 9. Occupancy and minimum-replicate thresholds
+Table_S7	Table_S7.xlsx	Founder_entry	Data	Table_S7/Source_data/Full_equalized_iterations.csv	Intersections/Full_equalized_iterations.csv	Sheet 10. All 72,000 regenerated draw-by-metric records
+Table_S7	Table_S7.xlsx	Founder_entry	Data	Table_S7/Source_data/TableS7_ASV_intersections.tsv	TableS7_ASV_intersections.tsv	Sheet 13. Intersection sensitivity to OTU and ASV definitions
+Table_S7	Table_S7.xlsx	Diversity	Data	Table_S7/Source_data/TableS7_Equal_coverage_intersections.tsv	TableS7_Equal_coverage_intersections.tsv	Sheet 11 (Equal_coverage_intersections). Equal-coverage intersections over 100 iterations.
+Table_S7	Table_S7.xlsx	Diversity	Data	Table_S7/Source_data/TableS7_Equal_coverage_iterations.tsv	TableS7_Equal_coverage_iterations.tsv	Sheet 11. Counts for 71 sets or totals at k = 1 and 2, each over 100 equal-coverage draws.
+Table_S7	Table_S7.xlsx	Diversity	Data	Table_S7/Source_data/TableS7_Read_threshold.tsv	TableS7_Read_threshold.tsv	Sheet 12 (Read_threshold). Pooled richness and intersection sensitivity to read thresholds.
+Table_S7	Table_S7.xlsx	Diversity	Data	Table_S7/Source_data/TableS7_prevalence_filters.tsv	TableS7_prevalence_filters.tsv	Sheet 14 (Prevalence_filters). Effects of minimum occurrence thresholds.
+Table_S7	Table_S7.xlsx	Diversity	Data	Table_S7/Source_data/TableS7_low_count_detections.tsv	TableS7_low_count_detections.tsv	Sheet 15 (Low_count_detections). Low-count detections by treatment.
+Table_S7	Table_S7.xlsx	Founder_entry	Check	Table_S7/Source_data/Founder_entry_checks.tsv	Founder_entry_checks.tsv	Data-block comparisons for Tables S2 through S8 from the founder-entry pipeline.
+Table_S7	Table_S7.xlsx	Diversity	Check	Table_S7/Source_data/TableS7_diversity_checks.tsv	TableS7_diversity_checks.tsv	Worksheet comparisons for the data blocks computed by the diversity pipeline.
+Table_S8	Table_S8.xlsx	Founder_entry	Data	Table_S8/Source_data/TableS8_ASV_overdispersion.tsv	TableS8_ASV_overdispersion.tsv	Sheet 4. Among-replicate dispersion by feature definition and read depth
+Table_S8	Table_S8.xlsx	Diversity	Data	Table_S8/Source_data/TableS8_sheet1_summary.tsv	TableS8_sheet1_summary.tsv	Sheet 1. Treatment-level dispersion summaries.
+Table_S8	Table_S8.xlsx	Diversity	Data	Table_S8/Source_data/TableS8_sheet2_otu_level.tsv	TableS8_sheet2_otu_level.tsv	Sheet 2. Per-OTU dispersion tests, including 9,457 treatment–OTU records.
+Table_S8	Table_S8.xlsx	Diversity	Data	Table_S8/Source_data/TableS8_sheet3_occurrence_bins.tsv	TableS8_sheet3_occurrence_bins.tsv	Sheet 3. Dispersion by occurrence bin.
+Table_S8	Table_S8.xlsx	Diversity	Data	Table_S8/Source_data/TableS8_prevalence_filters.tsv	TableS8_prevalence_filters.tsv	Sheet 5. Effect of prevalence filtering on the dispersion results.
+Table_S8	Table_S8.xlsx	Founder_entry	Check	Table_S8/Source_data/Founder_entry_checks.tsv	Founder_entry_checks.tsv	Data-block comparisons for Tables S2 through S8 from the founder-entry pipeline.
+Table_S8	Table_S8.xlsx	Diversity	Check	Table_S8/Source_data/TableS8_diversity_checks.tsv	TableS8_diversity_checks.tsv	Worksheet comparisons for the data blocks computed by the diversity pipeline.
+Table_S9	Table_S9.xlsx	Diversity	Data	Table_S9/Source_data/TableS9_Macro.csv	TableS9_Macro.csv	Sheet 1 (macroEcoFit). Gamma, Taylor’s law and lognormal parameters by treatment.
+Table_S9	Table_S9.xlsx	Diversity	Check	Table_S9/Source_data/TableS9_diversity_checks.tsv	TableS9_diversity_checks.tsv	Worksheet comparisons for the data blocks computed by the diversity pipeline.
+Table_S10	Table_S10.xlsx	Diversity	Data	Table_S10/Source_data/TableS10_Alpha.csv	TableS10_Alpha.csv	1.Alpha_values. Four alpha-diversity measures per sample.
+Table_S10	Table_S10.xlsx	Diversity	Data	Table_S10/Source_data/TableS10_Alpha_summary.csv	TableS10_Alpha_summary.csv	2.Summary_by_treatment. Descriptive statistics by treatment.
+Table_S10	Table_S10.xlsx	Diversity	Data	Table_S10/Source_data/TableS10_Global.csv	TableS10_Global.csv	3.Global_tests. ANOVA and Kruskal–Wallis results.
+Table_S10	Table_S10.xlsx	Diversity	Data	Table_S10/Source_data/TableS10_TukeyHSD.csv	TableS10_TukeyHSD.csv	4.Pairwise_TukeyHSD_all. Pairwise Tukey comparisons.
+Table_S10	Table_S10.xlsx	Diversity	Data	Table_S10/Source_data/TableS10_Wilcoxon.csv	TableS10_Wilcoxon.csv	5.Pairwise_Wilcoxon_all. Adjusted pairwise Wilcoxon tests.
+Table_S10	Table_S10.xlsx	Diversity	Data	Table_S10/Source_data/TableS10_sheet6_Hill_numbers_per_sample.tsv	TableS10_sheet6_Hill_numbers_per_sample.tsv	6.Hill_numbers_per_sample. Fixed-depth and equal-coverage estimates.
+Table_S10	Table_S10.xlsx	Diversity	Data	Table_S10/Source_data/TableS10_sheet7_Hill_numbers_tests.tsv	TableS10_sheet7_Hill_numbers_tests.tsv	7.Hill_numbers_tests. Comparisons among treatments and D0 versus D1.
+Table_S10	Table_S10.xlsx	Diversity	Data	Table_S10/Source_data/TableS10_eta2.csv	TableS10_eta2.csv	Companion to 3.Global_tests. ANOVA effect sizes reported in the text.
+Table_S10	Table_S10.xlsx	Diversity	Check	Table_S10/Source_data/TableS10_diversity_checks.tsv	TableS10_diversity_checks.tsv	Worksheet comparisons for the data blocks computed by the diversity pipeline.
+Table_S11	Table_S11.xlsx	Diversity	Data	Table_S11/Source_data/TableS11_Global_Jaccard.csv	TableS11_Global_Jaccard.csv	1.Global_tests_Binary-Jaccard. Global tests with binary Jaccard dissimilarity.
+Table_S11	Table_S11.xlsx	Diversity	Data	Table_S11/Source_data/TableS11_Pairwise_Jaccard.csv	TableS11_Pairwise_Jaccard.csv	2.Pairwise_tests_Binary-Jaccard. Pairwise treatment comparisons.
+Table_S11	Table_S11.xlsx	Diversity	Data	Table_S11/Source_data/TableS11_Dispersion_global.csv	TableS11_Dispersion_global.csv	Binary Jaccard global dispersion test. See the note in cell A19 of the fourth worksheet.
+Table_S11	Table_S11.xlsx	Diversity	Data	Table_S11/Source_data/TableS11_Dispersion_pairwise.csv	TableS11_Dispersion_pairwise.csv	3.Beta_dispersion_pairwise_Bi. Pairwise dispersion tests.
+Table_S11	Table_S11.xlsx	Diversity	Data	Table_S11/Source_data/Sup_Fig_S3_GlobalStats.csv	Sup_Fig_S3_GlobalStats.csv	4.Global_tests_Bray-Curtis_CLR. Global abundance-sensitive tests.
+Table_S11	Table_S11.xlsx	Diversity	Data	Table_S11/Source_data/Sup_Fig_S3_PairwisePERMANOVA.csv	Sup_Fig_S3_PairwisePERMANOVA.csv	5.PairwiseTest_BrayCurtis_CLR. Pairwise PERMANOVA results.
+Table_S11	Table_S11.xlsx	Diversity	Data	Table_S11/Source_data/Sup_Fig_S3_OrdinationInfo.csv	Sup_Fig_S3_OrdinationInfo.csv	6.Ordination_info. Bray–Curtis and Aitchison ordination diagnostics.
+Table_S11	Table_S11.xlsx	Diversity	Check	Table_S11/Source_data/TableS11_diversity_checks.tsv	TableS11_diversity_checks.tsv	Worksheet comparisons for the data blocks computed by the diversity pipeline.
+Table_S12	Table_S12.xlsx	Diversity	Data	Table_S12/Source_data/Zeta_commonN_sample_numbers.csv	Zeta/Zeta_commonN_sample_numbers.csv	Sample_numbers. Original sample counts by treatment.
+Table_S12	Table_S12.xlsx	Diversity	Data	Table_S12/Source_data/Zeta_commonN_curve_summary.csv	Zeta/Zeta_commonN_curve_summary.csv	Curve_summary. Zeta decay and ratio curves from archived fits.
+Table_S12	Table_S12.xlsx	Diversity	Data	Table_S12/Source_data/Zeta_commonN_AIC_summary.csv	Zeta/Zeta_commonN_AIC_summary.csv	AIC_summary. Model AIC distributions from archived fits.
+Table_S12	Table_S12.xlsx	Diversity	Data	Table_S12/Source_data/Zeta_commonN_metrics_summary.csv	Zeta/Zeta_commonN_metrics_summary.csv	Metrics_summary. Zeta metrics by treatment and sample size.
+Table_S12	Table_S12.xlsx	Diversity	Data	Table_S12/Source_data/Zeta_commonN_framework_probability_summary.csv	Zeta/Zeta_commonN_framework_probability_summary.csv	Framework_probability. Iteration-level support for each pattern.
+Table_S12	Table_S12.xlsx	Diversity	Data	Table_S12/Source_data/Zeta_commonN_framework_summary.csv	Zeta/Zeta_commonN_framework_summary.csv	Framework_summary. Summary across iterations for each sample size.
+Table_S12	Table_S12.xlsx	Diversity	Data	Table_S12/Source_data/Zeta_commonN_trend_consistency_vs_n14.csv	Zeta/Zeta_commonN_trend_consistency_vs_n14.csv	Trend_vs_n14. Comparison with n = 14.
+Table_S12	Table_S12.xlsx	Diversity	Data	Table_S12/Source_data/Zeta_commonN_framework_by_iteration.csv	Zeta/Zeta_commonN_framework_by_iteration.csv	Companion to Framework_summary. Estimates for individual iterations.
+Table_S12	Table_S12.xlsx	Diversity	Check	Table_S12/Source_data/TableS12_diversity_checks.tsv	TableS12_diversity_checks.tsv	Worksheet comparisons for the data blocks computed by the diversity pipeline.
+Table_S13	Table_S13.xlsx	Assembly	Data	Table_S13/Source_data/PDiCAMP_processGroup.csv	PDiCAMP_processGroup.csv	Sheet 1. Select the 2,122 within-treatment pairs from the archived iCAMP turnover export.
+Table_S13	Table_S13.xlsx	Assembly	Data	Table_S13/Source_data/Figure4ABC_iCAMP_process_summary.csv	Figure4ABC_iCAMP_process_summary.csv	Sheet 2. Means and descriptive standard errors for five processes across six treatments.
+Table_S13	Table_S13.xlsx	Assembly	Data	Table_S13/Source_data/Figure4C_deterministic_stochastic_state_summary.csv	Figure4C_deterministic_stochastic_state_summary.csv	Sheet 3. Combined process percentages with standard errors derived from within-pair sums.
+Table_S13	Table_S13.xlsx	Assembly	Data	Table_S13/Source_data/TableS13_sheet4_Pool_size_raw_values.tsv	TableS13_sheet4_Pool_size_raw_values.tsv	Sheet 4. Reformat 14,400 treatment records from 2,400 archived pool-reduction fits.
+Table_S13	Table_S13.xlsx	Assembly	Data	Table_S13/Source_data/TableS13_sheet5_Pool_size_summary.tsv	TableS13_sheet5_Pool_size_summary.tsv	Sheet 5. Recalculate 144 summaries by treatment, sampling rule and pool size.
+Table_S13	Table_S13.xlsx	Assembly	Data	Table_S13/Source_data/TableS13_sheet6_Pool_size_matched_contrasts.tsv	TableS13_sheet6_Pool_size_matched_contrasts.tsv	Sheet 6. Recalculate 16 matched within-run contrasts.
+Table_S13	Table_S13.xlsx	Assembly	Data	Table_S13/Source_data/TableS13_effect_sizes.csv	TableS13_effect_sizes.csv	Sheet 7. Pooled-SD effect sizes for differences in HoS relative to D0.
+Table_S13	Table_S13.xlsx	Assembly	Check	Table_S13/Source_data/check_tables.tsv	check_tables.tsv	Sheets 1–7. Compare every data row against the workbook. The report also includes Table S14.
+Table_S14	Table_S14.xlsx	Assembly	Data	Table_S14/Source_data/TableS14_sheet2_full_bin_contributions.tsv	TableS14_sheet2_full_bin_contributions.tsv	Sheet 2. Rebuild 3,750 bin, treatment and process combinations from archived iCAMP fits and counts.
+Table_S14	Table_S14.xlsx	Assembly	Data	Table_S14/Source_data/TableS14_sheet3_bin_statistics_by_treatment.tsv	TableS14_sheet3_bin_statistics_by_treatment.tsv	Sheet 3. Calculate detected OTUs and associated bin statistics for the six treatments.
+Table_S14	Table_S14.xlsx	Assembly	Data	Table_S14/Source_data/TableS14_sheet4_bin_taxonomy.tsv	TableS14_sheet4_bin_taxonomy.tsv	Sheet 4. Join taxonomy and treatment-specific OTU counts for 125 bins.
+Table_S14	Table_S14.xlsx	Assembly	Check	Table_S14/Source_data/check_tables.tsv	check_tables.tsv	Sheets 2–4. Compare every data row against the workbook. Sheet 1 defines the columns. The report also includes Table S13.
+Table_S15	Table_S15.xlsx	Networks	Data	Table_S15/Source_data/TableS15_sheet1_network_metrics.tsv	TableS15_sheet1_network_metrics.tsv	Sheet 1. Archived network properties and random reference values.
+Table_S15	Table_S15.xlsx	Networks	Data	Table_S15/Source_data/TableS15_sheet2_SES_vs_random.tsv	TableS15_sheet2_SES_vs_random.tsv	Sheet 2. Standardized differences from random networks.
+Table_S15	Table_S15.xlsx	Networks	Data	Table_S15/Source_data/TableS15_sheet3_MENA_common_n14.tsv	TableS15_sheet3_MENA_common_n14.tsv	Sheet 3. Topology in equal-size MENAP subsets.
+Table_S15	Table_S15.xlsx	Networks	Data	Table_S15/Source_data/TableS15_sheet4_sign_full_sample.tsv	TableS15_sheet4_sign_full_sample.tsv	Sheet 4. Association signs in the full-sample networks.
+Table_S15	Table_S15.xlsx	Networks	Data	Table_S15/Source_data/TableS15_sheet5_sign_common_n14.tsv	TableS15_sheet5_sign_common_n14.tsv	Sheet 5. Association signs at equal sample size.
+Table_S15	Table_S15.xlsx	Networks	Data	Table_S15/Source_data/TableS15_sheet6_OTU_accumulation.tsv	TableS15_sheet6_OTU_accumulation.tsv	Sheet 6. Expected detections and eligibility in Fig. S8.
+Table_S15	Table_S15.xlsx	Networks	Check	Table_S15/Source_data/Network_topology.tsv	Network_topology.tsv	Sheet 1. Recompute eight empirical metrics per network.
+Table_S15	Table_S15.xlsx	Networks	Check	Table_S15/Source_data/Random_networks_check.tsv	Random_networks_check.tsv	Sheets 1–2. Null means, sample SDs and effect sizes across 6,000 random networks.
+Table_S16	Table_S16.xlsx	Networks	Data	Table_S16/Source_data/Node_attributes.tsv	Node_attributes.tsv	Sheet 1. Attributes and module assignments of 1,063 nodes in large modules.
+Table_S16	Table_S16.xlsx	Networks	Data	Table_S16/Source_data/Large_modules.tsv	Large_modules.tsv	Sheet 2. Attributes and taxonomy of 283 selected node records.
+Table_S16	Table_S16.xlsx	Networks	Data	Table_S16/Source_data/Node_importance.tsv	Node_importance.tsv	Supplementary Methods S8. Gini importance of six attributes across all nodes of each network.
+Table_S16	Table_S16.xlsx	Networks	Check	Table_S16/Source_data/Degree_audit.tsv	Degree_audit.tsv	Compare archived node degrees against the six edge lists.
+Table_S17	Table_S17.xlsx	Cultivation	Data	Table_S17/Source_data/Isolate_records.tsv	Isolate_records.tsv	Sheet 1. Archived strain records and taxonomy. Storage details and Sanger sequences remain in the workbook.
+Table_S17	Table_S17.xlsx	Cultivation	Data	Table_S17/Source_data/Node_mapping.tsv	Node_mapping.tsv	Sheet 2. Reconstruct all six fields for 209 node records.
+Table_S17	Table_S17.xlsx	Cultivation	Data	Table_S17/Source_data/S9C.csv	S9C.csv	Sheet 3. Counts, totals and annotations for Fig. S9C.
+Table_S17	Table_S17.xlsx	Cultivation	Check	Table_S17/Source_data/S17_node_selection.tsv	S17_node_selection.tsv	Sheet 2. Eligibility and membership for all 283 candidate records.
+Table_S17	Table_S17.xlsx	Cultivation	Check	Table_S17/Source_data/Similarity_rule_audit.tsv	Similarity_rule_audit.tsv	Sheet 2. Compare the archived assignments with an identity threshold of 85%.

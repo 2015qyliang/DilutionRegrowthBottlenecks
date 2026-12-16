@@ -1,0 +1,40 @@
+Package	Version	Use
+data.table	1.18.6.1	default
+digest	0.6.39	default
+readxl	1.6.0	default
+tidyverse	2.0.0	default
+dplyr	1.2.1	default
+readr	2.2.0	default
+tidyr	1.3.2	default
+tibble	3.3.1	default
+stringr	1.6.0	default
+ggplot2	4.0.3	default
+ggrepel	0.9.8	default
+ggsci	5.2.0	default
+patchwork	1.3.2	default
+scales	1.4.0	default
+ragg	1.5.2	default
+RColorBrewer	1.1-3	default
+reshape2	1.4.5	default
+gridExtra	2.3.1	default
+viridis	0.6.5	default
+ape	5.8-1	default
+vegan	2.7-6	default
+microeco	2.4.1	default
+GUniFrac	1.9	default
+iNEXT	3.0.2	default
+pracma	2.4.6	default
+doBy	4.7.2	default
+ggraph	2.2.2	network panels
+igraph	2.3.3	default
+packcircles	0.3.7	network panels
+jcolors	0.0.5	network panels
+SpiecEasi	2.0.0	optional
+jsonlite	2.0.0	optional
+pulsar	0.3.13	optional
+iCAMP	1.9.1	optional
+NST	3.1.10	optional
+betapart		optional
+zetadiv		optional
+dada2	1.40.0	optional
+randomForest	4.7-1.2	optional

@@ -1,0 +1,5 @@
+Analysis,No. replicates per treatment,Prob_D1_has_highest_total_OTUs,Median_D1_total_rank,Prob_D1_specific_positive,Prob_D0_D1_shared_positive,Prob_all_treatment_shared_positive,Prob_D1_D3_D5_D6_D7_shared_positive,Prob_D3_D5_D6_D7_shared_positive,Prob_D6_D7_shared_positive,Median_D1_specific_count,D1_specific_count_2.5,D1_specific_count_97.5,Median_all_treatment_shared_count,All_treatment_shared_count_2.5,All_treatment_shared_count_97.5,Median_D1_D3_D5_D6_D7_shared_count,D1_D3_D5_D6_D7_shared_count_2.5,D1_D3_D5_D6_D7_shared_count_97.5,Median_D3_D5_D6_D7_shared_count,D3_D5_D6_D7_shared_count_2.5,D3_D5_D6_D7_shared_count_97.5
+Equalized replicate number,8,1,1,1,1,1,1,1,1,471,446,533.05,102,82,118,41,27,55,40,22,57
+Equalized replicate number,10,1,1,1,1,1,1,1,1,450,431,473.025,117,99,133,54,39,68.02499999999998,47,25.975,63
+Equalized replicate number,12,1,1,1,1,1,1,1,1,435,421,455,130,113,146,66,51,82,53,31,67
+Equalized replicate number,14,1,1,1,1,1,1,1,1,423,413,440,142,126,158,78,64,95,57,38,69

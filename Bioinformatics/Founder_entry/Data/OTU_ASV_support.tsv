@@ -1,0 +1,7 @@
+ASV_set	ASVs	D0_class	OTUs	pct_OTUs_with_ASV	pct_D0_reads_of_class
+DADA2, pseudo-pooled	1981	D0-abundant	110	95.5	99.2
+DADA2, pseudo-pooled	1981	D0-rare	2237	39.3	68.5
+DADA2, pseudo-pooled	1981	not detected in D0	1136	16.3	
+UNOISE, minsize 2 (rebuilt)	21461	D0-abundant	110	100	100
+UNOISE, minsize 2 (rebuilt)	21461	D0-rare	2237	81.4	95.9
+UNOISE, minsize 2 (rebuilt)	21461	not detected in D0	1136	50.2	

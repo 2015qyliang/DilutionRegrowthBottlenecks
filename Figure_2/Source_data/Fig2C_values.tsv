@@ -1,0 +1,36 @@
+Dilution treatment	Simulated founder-entry scenario	PERMANOVA R²	Shown in Fig. 2C	Rank by PERMANOVA R²	Boxed in Fig. 2C
+D1	Random select	0.103839	0.104	4	FALSE
+D1	Observed probability	0.097476	0.097	3	FALSE
+D1	Broken-stick	0.140623	0.141	5	FALSE
+D1	Preemption	0.421649	0.422	7	FALSE
+D1	Lognormal	0.216111	0.216	6	FALSE
+D1	Zipf	0.088504	0.089	1	TRUE
+D1	Zipf-Mandelbrot	0.093935	0.094	2	FALSE
+D3	Random select	0.198902	0.199	1	TRUE
+D3	Observed probability	0.257135	0.257	4	FALSE
+D3	Broken-stick	0.27714	0.277	5	FALSE
+D3	Preemption	0.391451	0.391	7	FALSE
+D3	Lognormal	0.295378	0.295	6	FALSE
+D3	Zipf	0.241732	0.242	2	FALSE
+D3	Zipf-Mandelbrot	0.253632	0.254	3	FALSE
+D5	Random select	0.156495	0.156	1	TRUE
+D5	Observed probability	0.299414	0.299	6	FALSE
+D5	Broken-stick	0.232487	0.232	2	FALSE
+D5	Preemption	0.309453	0.309	7	FALSE
+D5	Lognormal	0.298381	0.298	5	FALSE
+D5	Zipf	0.278739	0.279	3	FALSE
+D5	Zipf-Mandelbrot	0.293982	0.294	4	FALSE
+D6	Random select	0.164229	0.164	1	TRUE
+D6	Observed probability	0.385592	0.386	6	FALSE
+D6	Broken-stick	0.243578	0.244	2	FALSE
+D6	Preemption	0.298334	0.298	3	FALSE
+D6	Lognormal	0.371019	0.371	4	FALSE
+D6	Zipf	0.381395	0.381	5	FALSE
+D6	Zipf-Mandelbrot	0.396884	0.397	7	FALSE
+D7	Random select	0.118814	0.119	1	TRUE
+D7	Observed probability	0.345789	0.346	6	FALSE
+D7	Broken-stick	0.182689	0.183	2	FALSE
+D7	Preemption	0.205159	0.205	3	FALSE
+D7	Lognormal	0.314175	0.314	4	FALSE
+D7	Zipf	0.336018	0.336	5	FALSE
+D7	Zipf-Mandelbrot	0.347351	0.347	7	FALSE

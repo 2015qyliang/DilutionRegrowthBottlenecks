@@ -1,0 +1,43 @@
+Method	Edge selection	Dilution treatment	Samples in treatment	Networks (14 samples each)	Networks with no edge	Nodes, median	Edges, median	Edges, 2.5% quantile	Edges, 97.5% quantile	Negative edges (%), median	Negative edges (%), 2.5% quantile	Negative edges (%), 97.5% quantile	Modularity, median
+SparCC (FastSpar)	|rho| >= 0.5 (no significance filter)	D0	14	1	0	518	23531			48.6			
+SparCC (FastSpar)	|rho| >= 0.5 (no significance filter)	D1	14	1	0	415	6966			45			
+SparCC (FastSpar)	|rho| >= 0.5 (no significance filter)	D3	20	100	0	112	502.5	364.9	611.7	40.4	36.1	44	
+SparCC (FastSpar)	|rho| >= 0.5 (no significance filter)	D5	20	100	0	114	527.5	401.6	619	42.7	35.8	46.4	
+SparCC (FastSpar)	|rho| >= 0.5 (no significance filter)	D6	40	100	0	107	429.5	283.6	707.9	35.1	22.3	44.3	
+SparCC (FastSpar)	|rho| >= 0.5 (no significance filter)	D7	40	100	0	66	242	140.9	351.6	31.1	23.1	38.9	
+SparCC (FastSpar)	|rho| >= 0.6 (no significance filter)	D0	14	1	0	391	9663			48			
+SparCC (FastSpar)	|rho| >= 0.6 (no significance filter)	D1	14	1	0	298	2347			42			
+SparCC (FastSpar)	|rho| >= 0.6 (no significance filter)	D3	20	100	0	81	196	132.4	243	31.3	24.3	39	
+SparCC (FastSpar)	|rho| >= 0.6 (no significance filter)	D5	20	100	0	85	214	148.4	266	29	18.5	37.6	
+SparCC (FastSpar)	|rho| >= 0.6 (no significance filter)	D6	40	100	0	85	172.5	112.4	305.5	22.7	8.1	37.2	
+SparCC (FastSpar)	|rho| >= 0.6 (no significance filter)	D7	40	100	0	53	127	58.4	184.7	20.9	11.2	33.7	
+SparCC (FastSpar)	|rho| >= 0.7 (no significance filter)	D0	14	1	0	249	3136			48.4			
+SparCC (FastSpar)	|rho| >= 0.7 (no significance filter)	D1	14	1	0	172	654			36.7			
+SparCC (FastSpar)	|rho| >= 0.7 (no significance filter)	D3	20	100	0	46	68	41.5	86.5	19.6	10.3	32.2	
+SparCC (FastSpar)	|rho| >= 0.7 (no significance filter)	D5	20	100	0	50	75	47	100	13.4	4.5	24.9	
+SparCC (FastSpar)	|rho| >= 0.7 (no significance filter)	D6	40	100	0	50.5	65	38.9	104.1	9	0	29	
+SparCC (FastSpar)	|rho| >= 0.7 (no significance filter)	D7	40	100	0	36.5	53	23	98.1	11.1	2.1	23	
+SparCC (FastSpar)	|rho| >= 0.8 (no significance filter)	D0	14	1	0	124	761			46.4			
+SparCC (FastSpar)	|rho| >= 0.8 (no significance filter)	D1	14	1	0	69	124			29.8			
+SparCC (FastSpar)	|rho| >= 0.8 (no significance filter)	D3	20	100	0	17.5	18	8.5	26	4.8	0	17.8	
+SparCC (FastSpar)	|rho| >= 0.8 (no significance filter)	D5	20	100	0	20	17	8.5	30.5	0	0	16.8	
+SparCC (FastSpar)	|rho| >= 0.8 (no significance filter)	D6	40	100	0	20	16	7	29	0	0	12.8	
+SparCC (FastSpar)	|rho| >= 0.8 (no significance filter)	D7	40	100	0	17.5	14	5	37.1	0	0	15.1	
+SPIEC-EASI (MB, StARS)	StARS threshold 0.01	D0	14	1	0	606	770			41.7			0.819
+SPIEC-EASI (MB, StARS)	StARS threshold 0.01	D1	14	1	0	116	88			22.7			0.915
+SPIEC-EASI (MB, StARS)	StARS threshold 0.01	D3	20	30	1	19	12	4.4	18	0	0	17.1	0.84
+SPIEC-EASI (MB, StARS)	StARS threshold 0.01	D5	20	30	0	27.5	18	12	26.3	0	0	9.8	0.847
+SPIEC-EASI (MB, StARS)	StARS threshold 0.01	D6	40	30	1	29.5	18	5.8	29	0	0	5.4	0.889
+SPIEC-EASI (MB, StARS)	StARS threshold 0.01	D7	40	30	15	1	0.5	0	9.5	0	0	0	0
+SPIEC-EASI (MB, StARS)	StARS threshold 0.025	D0	14	1	0	732	2616			45			0.512
+SPIEC-EASI (MB, StARS)	StARS threshold 0.025	D1	14	1	0	467	893			40.1			0.619
+SPIEC-EASI (MB, StARS)	StARS threshold 0.025	D3	20	30	0	54.5	38.5	24.6	60	16.7	7.5	33.6	0.893
+SPIEC-EASI (MB, StARS)	StARS threshold 0.025	D5	20	30	0	55	40	33.5	53.6	9.6	2.7	18.7	0.877
+SPIEC-EASI (MB, StARS)	StARS threshold 0.025	D6	40	30	0	69	49	29.7	70.3	6.2	0	14.8	0.915
+SPIEC-EASI (MB, StARS)	StARS threshold 0.025	D7	40	30	0	28	18.5	13.5	37.3	0	0	8.3	0.845
+SPIEC-EASI (MB, StARS)	StARS threshold 0.05	D0	14	1	0	732	6157			46.2			0.36
+SPIEC-EASI (MB, StARS)	StARS threshold 0.05	D1	14	1	0	467	2174			43.9			0.384
+SPIEC-EASI (MB, StARS)	StARS threshold 0.05	D3	20	30	0	116.5	126.5	104.2	156.6	32.7	24.3	42.6	0.792
+SPIEC-EASI (MB, StARS)	StARS threshold 0.05	D5	20	30	0	102.5	104	88.2	129.8	26.9	19.9	34.4	0.805
+SPIEC-EASI (MB, StARS)	StARS threshold 0.05	D6	40	30	0	109	123.5	88.2	151.6	22.1	10.1	28.8	0.787
+SPIEC-EASI (MB, StARS)	StARS threshold 0.05	D7	40	30	0	56	51.5	34.7	67.2	10.8	6.2	20.6	0.826

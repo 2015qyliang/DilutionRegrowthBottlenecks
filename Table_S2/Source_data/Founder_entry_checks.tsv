@@ -1,0 +1,29 @@
+Block	Rows	Columns	Status
+S2 model fit	5	7	PASS
+S3 scenario codes and strategies	7	2	PASS
+S3 simulation totals	7	1	PASS
+S4 1	35	15	PASS
+S4 2	35	14	PASS
+S4 3	10	12	PASS
+S4 4	35	14	PASS
+S5 abundance classes	2	4	PASS
+S5 occupancy classes	5	2	PASS
+S5 fate	14082	11	PASS
+S5 effective founder number	10	11	PASS
+S5 fate statistics	30	18	PASS
+S5 read shares	90	14	PASS
+S5 correspondence	6	6	PASS
+S6 intersections	60	12	PASS
+S6 OTU memberships	3483	13	PASS
+S6 archived taxonomy	3483	7	PASS
+S7 Sample_numbers	6	2	PASS
+S7 Analysis_parameters	6	2	PASS
+S7 Observed_full_data	18	2	PASS
+S7 Equalized_summary_all_n	72	12	PASS
+S7 Trend_vs_n14	72	20	PASS
+S7 Framework_by_iteration	4000	15	PASS
+S7 Framework_summary	4	22	PASS
+S7 Occupancy_threshold_summary	72	6	PASS
+S7 Full_equalized_iterations	72000	5	PASS
+S7 intersections	6	12	PASS
+S8 dispersion	36	7	PASS

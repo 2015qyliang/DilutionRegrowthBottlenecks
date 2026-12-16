@@ -1,0 +1,25 @@
+Metric	Dilution treatment	Observed network	Random networks, mean	Random networks, SD	SES (observed - mean) / SD
+Average path distance (APD)	D0	6.248	2.85	0.003	1132.67
+Average path distance (APD)	D1	4.602	4.404	0.028	7.07
+Average path distance (APD)	D3	5.17	4.752	0.166	2.52
+Average path distance (APD)	D5	3.697	4.365	0.141	-4.74
+Average path distance (APD)	D6	3.122	3.318	0.038	-5.16
+Average path distance (APD)	D7	2.924	2.718	0.057	3.61
+Average clustering coefficient (avgCC)	D0	0.355	0.024	0.002	165.5
+Average clustering coefficient (avgCC)	D1	0.239	0.009	0.003	76.67
+Average clustering coefficient (avgCC)	D3	0.136	0.019	0.013	9
+Average clustering coefficient (avgCC)	D5	0.07	0.023	0.014	3.36
+Average clustering coefficient (avgCC)	D6	0.006	0.038	0.012	-2.67
+Average clustering coefficient (avgCC)	D7	0	0.094	0.029	-3.24
+Modularity	D0	0.645	0.277	0.005	73.6
+Modularity	D1	0.59	0.489	0.006	16.83
+Modularity	D3	0.676	0.603	0.016	4.56
+Modularity	D5	0.597	0.57	0.016	1.69
+Modularity	D6	0.433	0.436	0.013	-0.23
+Modularity	D7	0.326	0.386	0.021	-2.86
+Nestedness	D0	0.18	0.029	0.003	50.33
+Nestedness	D1	0.123	0.012	0.003	37
+Nestedness	D3	0.038	0.029	0.01	0.9
+Nestedness	D5	0.074	0.035	0.012	3.25
+Nestedness	D6	0.14	0.05	0.011	8.18
+Nestedness	D7	0.346	0.124	0.029	7.66

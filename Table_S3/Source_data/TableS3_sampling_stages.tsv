@@ -1,0 +1,6 @@
+Source	Treatment	Copies_per_OTU	Fraction	Seed_offset
+D0	D1	10	0.1	0
+D1	D3	100	0.01	200
+D3	D5	100	0.01	300
+D5	D6	10	0.1	400
+D6	D7	10	0.1	500

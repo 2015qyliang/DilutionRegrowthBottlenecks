@@ -1,0 +1,11 @@
+Table	Sheet_position	File	Rows	Max_absolute_error	Tolerance
+S13	1	PDiCAMP_processGroup.csv	2122	0	1e-08
+S13	2	Figure4ABC_iCAMP_process_summary.csv	30	0	1e-08
+S13	3	Figure4C_deterministic_stochastic_state_summary.csv	6	9.9475983006414e-14	1e-08
+S13	4	TableS13_sheet4_Pool_size_raw_values.tsv	14400	1.11022302462516e-16	1e-08
+S13	5	TableS13_sheet5_Pool_size_summary.tsv	144	1.4210854715202e-14	1e-08
+S13	6	TableS13_sheet6_Pool_size_matched_contrasts.tsv	16	0	1e-08
+S13	7	TableS13_effect_sizes.csv	5	6.03961325396085e-14	1e-08
+S14	2	TableS14_sheet2_full_bin_contributions.tsv	3750	4.9960036108132e-16	1e-08
+S14	3	TableS14_sheet3_bin_statistics_by_treatment.tsv	6	0	1e-08
+S14	4	TableS14_sheet4_bin_taxonomy.tsv	125	0	1e-08
